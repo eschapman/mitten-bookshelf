@@ -196,6 +196,55 @@
     "claimed": false
   },
   {
+    "id": "10299797886159421384",
+    "slug": "2-dandelions-bookshop",
+    "name": "2 Dandelions Bookshop",
+    "address": "428 W Main St",
+    "city": "Brighton",
+    "zip": "48116",
+    "region": "southeast-michigan",
+    "lat": 42.53,
+    "lng": -83.785,
+    "phone": "+1810-522-5310",
+    "website": "http://www.2dandelionsbookshop.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "7392593349255277782",
     "slug": "book-nook",
     "name": "Book Nook",
