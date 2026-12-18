@@ -1,0 +1,60 @@
+---
+import '../styles/global.css';
+import mark from '../components/mark.svg?url';
+const { title, description = 'Every independent bookstore in Michigan, on one map. Read local. Love local.', schema } = Astro.props;
+const path = Astro.url.pathname;
+const fullTitle = title ? `${title} | Mitten Bookshelf` : 'Mitten Bookshelf | Every indie bookstore in Michigan';
+const canonical = new URL(path, Astro.site).href;
+const nav = [
+  { href: '/', label: 'Map' },
+  { href: '/regions/', label: 'Regions' },
+  { href: '/about/', label: 'About' },
+  { href: '/submit/', label: 'Add a store' },
+];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Nunito+Sans:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet" />
+  {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+  <slot name="head" />
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/"><img src={mark} alt="" width="40" height="40" />Mitten Bookshelf</a>
+      <nav class="nav" aria-label="Main">
+        {nav.map((n) => <a href={n.href} aria-current={(n.href === '/' ? path === '/' : path.startsWith(n.href)) ? 'page' : undefined}>{n.label}</a>)}
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <slot />
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div>
+        <p><span class="note">Read local. Love local.</span></p>
+        <p class="muted">We're mapping every independent bookstore in Michigan, so you always know where your next great find is waiting.</p>
+      </div>
+      <div>
+        <p><a href="/submit/">Know a shop we missed?</a><br /><a href="/about/">About this map</a></p>
+        <p class="muted">Store info changes. Always check before you drive.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

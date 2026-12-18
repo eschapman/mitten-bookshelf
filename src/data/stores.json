@@ -1,0 +1,1835 @@
+[
+  {
+    "id": "18115823756336578580",
+    "slug": "literati-bookstore",
+    "name": "Literati Bookstore",
+    "address": "124 E Washington St",
+    "city": "Ann Arbor",
+    "zip": "48104",
+    "region": "southeast-michigan",
+    "lat": 42.28,
+    "lng": -83.747,
+    "phone": "+1734-585-5567",
+    "website": "http://literatibookstore.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 9pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 9pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 7pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "2233292430223804366",
+    "slug": "schuler-books-ann-arbor",
+    "name": "Schuler Books Ann Arbor",
+    "address": "2513 Jackson Ave",
+    "city": "Ann Arbor",
+    "zip": "48103",
+    "region": "southeast-michigan",
+    "lat": 42.279,
+    "lng": -83.783,
+    "phone": "+1734-662-0600",
+    "website": "http://www.schulerbooks.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "9am to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "10am to 8pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "12710403466771242098",
+    "slug": "the-dawn-treader-book-shop",
+    "name": "The Dawn Treader Book Shop",
+    "address": "514 E Liberty St",
+    "city": "Ann Arbor",
+    "zip": "48104",
+    "region": "southeast-michigan",
+    "lat": 42.279,
+    "lng": -83.743,
+    "phone": "+1734-995-1008",
+    "website": "https://shop.dawntreaderbooks.com/",
+    "type": "used",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "12509707827949667756",
+    "slug": "midland-street-books",
+    "name": "Midland Street Books",
+    "address": "809 E Midland St",
+    "city": "Bay City",
+    "zip": "48706",
+    "region": "mid-michigan",
+    "lat": 43.602,
+    "lng": -83.898,
+    "phone": "+1989-402-1111",
+    "website": "http://www.midlandstreetbooks.com/",
+    "type": "used",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "7392593349255277782",
+    "slug": "book-nook",
+    "name": "Book Nook",
+    "address": "120 E Pine St",
+    "city": "Cadillac",
+    "zip": "49601",
+    "region": "northern-michigan",
+    "lat": 44.252,
+    "lng": -85.4,
+    "phone": "+1231-775-8171",
+    "website": null,
+    "type": "used",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9:30am to 5pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9:30am to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9:30am to 5pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "9:30am to 5pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "9:30am to 5pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9:30am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "15020202050537599088",
+    "slug": "horizon-books",
+    "name": "Horizon Books",
+    "address": "115 S Mitchell St",
+    "city": "Cadillac",
+    "zip": "49601",
+    "region": "northern-michigan",
+    "lat": 44.25,
+    "lng": -85.399,
+    "phone": "+1231-775-9979",
+    "website": "https://www.horizonbooks.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "9am to 9pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "11291277599282648818",
+    "slug": "john-k-king-used-and-rare-books",
+    "name": "John K. King Used & Rare Books",
+    "address": "901 W Lafayette Blvd",
+    "city": "Detroit",
+    "zip": "48226",
+    "region": "southeast-michigan",
+    "lat": 42.328,
+    "lng": -83.057,
+    "phone": "+1313-961-0622",
+    "website": "http://www.johnkingbooksdetroit.com/",
+    "type": "used",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9:30am to 5:30pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9:30am to 5:30pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "9:30am to 5:30pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9:30am to 5:30pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "18174624315886499233",
+    "slug": "books-and-things",
+    "name": "Books & Things",
+    "address": "104 Jordan St",
+    "city": "East Jordan",
+    "zip": "49727",
+    "region": "northern-michigan",
+    "lat": 45.153,
+    "lng": -85.135,
+    "phone": "+1231-536-2020",
+    "website": null,
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 2pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 3pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "15984150416216162987",
+    "slug": "canterbury-book-store",
+    "name": "Canterbury Book Store",
+    "address": "908 Ludington St",
+    "city": "Escanaba",
+    "zip": "49829",
+    "region": "northern-michigan",
+    "lat": 45.746,
+    "lng": -87.06,
+    "phone": "+1906-786-0751",
+    "website": "https://canterburybookstore.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 5:30pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 5:30pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 5:30pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 5:30pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 5:30pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "4644746388950677991",
+    "slug": "john-k-king-books-north",
+    "name": "John K. King Books North",
+    "address": "22524 Woodward Ave",
+    "city": "Ferndale",
+    "zip": "48220",
+    "region": "southeast-michigan",
+    "lat": 42.459,
+    "lng": -83.133,
+    "phone": "+1248-548-9050",
+    "website": "https://www.johnkingbooksdetroit.com/",
+    "type": "both",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "14273872027341564621",
+    "slug": "totem-books",
+    "name": "Totem Books",
+    "address": "620 W Court St",
+    "city": "Flint",
+    "zip": "48503",
+    "region": "mid-michigan",
+    "lat": 43.01,
+    "lng": -83.695,
+    "phone": "+1810-407-6402",
+    "website": "http://totembooksflint.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "9am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "9am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "12455405766704096135",
+    "slug": "cottage-book-shop",
+    "name": "Cottage Book Shop",
+    "address": "5989 S Lake St",
+    "city": "Glen Arbor",
+    "zip": "49636",
+    "region": "northern-michigan",
+    "lat": 44.897,
+    "lng": -85.989,
+    "phone": "+1231-334-4223",
+    "website": "http://cottagebooks.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 5pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 5pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 5pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "10am to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "4276023022263084310",
+    "slug": "randb-used-books",
+    "name": "R&B Used Books",
+    "address": "12830 S Saginaw St # F",
+    "city": "Grand Blanc",
+    "zip": "48439",
+    "region": "mid-michigan",
+    "lat": 42.918,
+    "lng": -83.619,
+    "phone": "+1810-695-7762",
+    "website": "http://www.randbusedbooks.com/",
+    "type": "used",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "6156940516356537198",
+    "slug": "argos-comics-and-used-book-shop",
+    "name": "Argos Comics & Used Book Shop",
+    "address": "1405 Robinson Rd SE",
+    "city": "Grand Rapids",
+    "zip": "49506",
+    "region": "west-michigan",
+    "lat": 42.958,
+    "lng": -85.635,
+    "phone": "+1616-454-0111",
+    "website": "http://argosgr.com/",
+    "type": "used",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "2017850298616573241",
+    "slug": "baker-book-house-christian-book-store",
+    "name": "Baker Book House - Christian Book Store",
+    "address": "2768 E Paris Ave SE",
+    "city": "Grand Rapids",
+    "zip": "49546",
+    "region": "west-michigan",
+    "lat": 42.913,
+    "lng": -85.568,
+    "phone": "+1616-957-3110",
+    "website": "https://bakerbookhouse.com/",
+    "type": "both",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9am to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9am to 5pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "44411042804227214",
+    "slug": "schuler-books-grand-rapids",
+    "name": "Schuler Books Grand Rapids",
+    "address": "2660 28th St SE",
+    "city": "Grand Rapids",
+    "zip": "49512",
+    "region": "west-michigan",
+    "lat": 42.912,
+    "lng": -85.601,
+    "phone": "+1616-942-2561",
+    "website": "http://www.schulerbooks.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "9am to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "10am to 7pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "8832637191504984618",
+    "slug": "between-the-covers",
+    "name": "Between the Covers",
+    "address": "106 E Main St",
+    "city": "Harbor Springs",
+    "zip": "49740",
+    "region": "northern-michigan",
+    "lat": 45.43,
+    "lng": -84.989,
+    "phone": "+1231-526-6658",
+    "website": "http://harborspringsbookstore.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9:30am to 5:30pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9:30am to 5:30pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9:30am to 5:30pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "9:30am to 5:30pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "9:30am to 5:30pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "3848182226717343136",
+    "slug": "nandis-knowledge-cafe",
+    "name": "Nandi's Knowledge Cafe",
+    "address": "71 Oakman Blvd",
+    "city": "Highland Park",
+    "zip": "48203",
+    "region": "southeast-michigan",
+    "lat": 42.403,
+    "lng": -83.11,
+    "phone": "+1313-865-1288",
+    "website": null,
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Open 24 hours"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Open 24 hours"
+      },
+      {
+        "day": "Fri",
+        "hours": "Open 24 hours"
+      },
+      {
+        "day": "Sat",
+        "hours": "Open 24 hours"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "13484844288196437092",
+    "slug": "blue-vase-books",
+    "name": "Blue Vase Books",
+    "address": "2048 J. Maddy Pkwy",
+    "city": "Interlochen",
+    "zip": "49643",
+    "region": "northern-michigan",
+    "lat": 44.658,
+    "lng": -85.769,
+    "phone": "+1231-276-3338",
+    "website": "http://www.bluevasebooks.com/",
+    "type": "used",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "10am to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "17348899805504759057",
+    "slug": "bookbug-and-this-is-a-bookstore",
+    "name": "Bookbug & this is a bookstore",
+    "address": "3019 Oakland Dr",
+    "city": "Kalamazoo",
+    "zip": "49008",
+    "region": "southwest-michigan",
+    "lat": 42.261,
+    "lng": -85.612,
+    "phone": "+1269-385-2847",
+    "website": "http://www.bookbugkalamazoo.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "9am to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "18283142392551409133",
+    "slug": "kazoo-books",
+    "name": "Kazoo Books",
+    "address": "2413 Parkview Ave",
+    "city": "Kalamazoo",
+    "zip": "49008",
+    "region": "southwest-michigan",
+    "lat": 42.26,
+    "lng": -85.62,
+    "phone": "+1269-553-6506",
+    "website": "http://kazoobooks.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "9am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "9am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "16324366012511801581",
+    "slug": "hooked",
+    "name": "Hooked",
+    "address": "3142 E Michigan Ave",
+    "city": "Lansing",
+    "zip": "48912",
+    "region": "mid-michigan",
+    "lat": 42.733,
+    "lng": -84.507,
+    "phone": "+1517-721-1330",
+    "website": "http://hookedlansing.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "8am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "8am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "8am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "8am to 10pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "8am to 10pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "8am to 10pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "8am to 8pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "14308096689757398319",
+    "slug": "book-mark",
+    "name": "Book Mark",
+    "address": "201 S Rath Ave",
+    "city": "Ludington",
+    "zip": "49431",
+    "region": "northern-michigan",
+    "lat": 43.954,
+    "lng": -86.449,
+    "phone": "+1231-843-2537",
+    "website": "http://www.bookmarkludington.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "7:30am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "7:30am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "7:30am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "7:30am to 12pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "7:30am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "7:30am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "7:30am to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "14781977182436985319",
+    "slug": "island-bookstore",
+    "name": "Island Bookstore",
+    "address": "7372 Main St",
+    "city": "Mackinac Island",
+    "zip": "49757",
+    "region": "upper-peninsula",
+    "lat": 45.849,
+    "lng": -84.619,
+    "phone": "+1906-847-6202",
+    "website": "http://islandbookstore.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9:30am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9:30am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9:30am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "9:30am to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "9:30am to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9:30am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "9:30am to 8pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "592728802520083384",
+    "slug": "snowbound-books",
+    "name": "Snowbound Books",
+    "address": "118 N 3rd St",
+    "city": "Marquette",
+    "zip": "49855",
+    "region": "upper-peninsula",
+    "lat": 46.544,
+    "lng": -87.395,
+    "phone": "+1906-228-4448",
+    "website": "http://www.snowboundbooks.com/",
+    "type": "both",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "10am to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "18345133231721349643",
+    "slug": "bestsellers-books-and-coffee-co",
+    "name": "Bestsellers Books and Coffee Co.",
+    "address": "360 S Jefferson St",
+    "city": "Mason",
+    "zip": "48854",
+    "region": "mid-michigan",
+    "lat": 42.579,
+    "lng": -84.443,
+    "phone": "+1517-676-6648",
+    "website": "https://www.bestsellersbookstore.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "7am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "7am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "7am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "7am to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "7am to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "7am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "9am to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "3970341556533224177",
+    "slug": "the-book-nook-and-java-shop",
+    "name": "The Book Nook & Java Shop",
+    "address": "8744 Ferry St",
+    "city": "Montague",
+    "zip": "49437",
+    "region": "west-michigan",
+    "lat": 43.417,
+    "lng": -86.355,
+    "phone": "+1231-894-5333",
+    "website": null,
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "9am to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "8520308639260776155",
+    "slug": "falling-rock-cafe-and-bookstore",
+    "name": "Falling Rock Cafe & Bookstore",
+    "address": "104 E Munising Ave",
+    "city": "Munising",
+    "zip": "49862",
+    "region": "upper-peninsula",
+    "lat": 46.411,
+    "lng": -86.655,
+    "phone": "+1906-387-3008",
+    "website": "http://www.fallingrockcafe.com/",
+    "type": "new",
+    "hours": null,
+    "description": null,
+    "status": "temporarily_closed",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "11415792521569482541",
+    "slug": "schuler-books-okemos",
+    "name": "Schuler Books Okemos",
+    "address": "1982 W Grand River Ave",
+    "city": "Okemos",
+    "zip": "48864",
+    "region": "mid-michigan",
+    "lat": 42.724,
+    "lng": -84.419,
+    "phone": "+1517-349-8840",
+    "website": "http://www.schulerbooks.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "7am to 9pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "6112315917898057041",
+    "slug": "jellybeans-used-books-and-entertainment",
+    "name": "Jellybean's Used Books and Entertainment",
+    "address": "2256 E Main St",
+    "city": "Owosso",
+    "zip": "48867",
+    "region": "mid-michigan",
+    "lat": 42.998,
+    "lng": -84.122,
+    "phone": "+1989-725-6949",
+    "website": "https://jellybeansowosso.square.site/",
+    "type": "used",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "16450036638018485785",
+    "slug": "mclean-and-eakin",
+    "name": "McLean and Eakin",
+    "address": "307 E Lake St",
+    "city": "Petoskey",
+    "zip": "49770",
+    "region": "northern-michigan",
+    "lat": 45.375,
+    "lng": -84.957,
+    "phone": "+1231-347-1180",
+    "website": "http://www.mcleanandeakin.com/",
+    "type": "both",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "8212365255458134392",
+    "slug": "novel-a-book-and-sandwich-shop",
+    "name": "Novel: A Book and Sandwich Shop",
+    "address": "307 S Main St",
+    "city": "Rochester",
+    "zip": "48307",
+    "region": "southeast-michigan",
+    "lat": 42.68,
+    "lng": -83.134,
+    "phone": null,
+    "website": "https://novelrochester.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "4509551529376886293",
+    "slug": "island-books-and-crafts",
+    "name": "Island Books & Crafts",
+    "address": "101 E Portage Ave",
+    "city": "Sault Ste. Marie",
+    "zip": "49783",
+    "region": "upper-peninsula",
+    "lat": 46.5,
+    "lng": -84.346,
+    "phone": "+1906-253-1768",
+    "website": "http://islandbooksandcrafts.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "779679000845793732",
+    "slug": "another-look-books",
+    "name": "Another Look Books",
+    "address": "22263 Goddard Rd",
+    "city": "Taylor",
+    "zip": "48180",
+    "region": "southeast-michigan",
+    "lat": 42.227,
+    "lng": -83.252,
+    "phone": "+1734-374-5665",
+    "website": "https://m.facebook.com/anotherlookbooks/",
+    "type": "used",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "9719397642780233865",
+    "slug": "lowrys-books",
+    "name": "Lowry's Books",
+    "address": "22 N Main St",
+    "city": "Three Rivers",
+    "zip": "49093",
+    "region": "southwest-michigan",
+    "lat": 41.944,
+    "lng": -85.634,
+    "phone": "+1269-273-7323",
+    "website": "http://www.lowrysbooks.com/",
+    "type": "used",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "11421597414968425874",
+    "slug": "higher-self-bookstore",
+    "name": "Higher Self Bookstore",
+    "address": "313 E Front St",
+    "city": "Traverse City",
+    "zip": "49684",
+    "region": "northern-michigan",
+    "lat": 44.764,
+    "lng": -85.617,
+    "phone": "+1231-941-5805",
+    "website": "http://www.higherselfbookstore.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "6320381297829835607",
+    "slug": "horizon-books",
+    "name": "Horizon Books",
+    "address": "243 E Front St",
+    "city": "Traverse City",
+    "zip": "49684",
+    "region": "northern-michigan",
+    "lat": 44.764,
+    "lng": -85.619,
+    "phone": "+1231-946-7290",
+    "website": "http://horizonbooks.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "7am to 10pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "7am to 10pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "7am to 10pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "7am to 10pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "7am to 10pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "7am to 10pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "7am to 10pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "13795433385039218653",
+    "slug": "the-folded-leaf",
+    "name": "The Folded Leaf",
+    "address": "414 E Eighth St Unit 103",
+    "city": "Traverse City",
+    "zip": "49686",
+    "region": "northern-michigan",
+    "lat": 44.759,
+    "lng": -85.615,
+    "phone": "+1231-714-0384",
+    "website": "http://www.thefoldedleafnomi.com/",
+    "type": "new",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  }
+]

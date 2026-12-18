@@ -1,0 +1,10 @@
+---
+import { typeLabel } from '../lib/data.js';
+const { store } = Astro.props;
+---
+<article class="card" data-name={store.name.toLowerCase()} data-city={store.city.toLowerCase()} data-type={store.type}>
+  <h3><a class="stretch" href={store.url}>{store.name}</a></h3>
+  <p class="muted" style="margin:0 0 8px">{store.city}</p>
+  <span class:list={['tag', store.type]}>{typeLabel[store.type]}</span>
+  {store.status === 'temporarily_closed' && <span class="tag warn">Temporarily closed</span>}
+</article>

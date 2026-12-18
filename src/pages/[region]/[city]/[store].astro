@@ -1,0 +1,106 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Map from '../../../components/Map.astro';
+import { allStores, regionBySlug, typeLabel, mapPoints } from '../../../lib/data.js';
+export function getStaticPaths() {
+  return allStores.map((s) => ({ params: { region: s.region, city: s.citySlug, store: s.slug }, props: { store: s } }));
+}
+const { store } = Astro.props;
+const region = regionBySlug(store.region);
+const nearby = allStores
+  .filter((s) => s.id !== store.id)
+  .map((s) => ({ s, d: Math.hypot(s.lat - store.lat, (s.lng - store.lng) * 0.73) }))
+  .sort((a, b) => a.d - b.d).slice(0, 3).map((x) => x.s);
+const phoneDisplay = store.phone?.replace(/^\+1(\d{3})-?(\d{3})-?(\d{4})$/, '($1) $2-$3');
+const dayMap = { Mon: 'Mo', Tue: 'Tu', Wed: 'We', Thu: 'Th', Fri: 'Fr', Sat: 'Sa', Sun: 'Su' };
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'BookStore',
+  name: store.name,
+  url: new URL(store.url, Astro.site).href,
+  ...(store.website && { sameAs: [store.website] }),
+  ...(store.phone && { telephone: store.phone }),
+  address: { '@type': 'PostalAddress', streetAddress: store.address, addressLocality: store.city, addressRegion: 'MI', postalCode: store.zip, addressCountry: 'US' },
+  geo: { '@type': 'GeoCoordinates', latitude: store.lat, longitude: store.lng },
+  ...(store.hours && { openingHours: store.hours.filter((h) => h.hours !== 'Closed').map((h) => `${dayMap[h.day]} ${h.hours}`) }),
+};
+const verified = store.last_verified_at ? new Date(store.last_verified_at).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) : null;
+const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${store.name}, ${store.address}, ${store.city}, MI ${store.zip}`)}`;
+---
+<Base title={`${store.name}, ${store.city}`} description={`${store.name} is an independent bookstore in ${store.city}, Michigan. Address, hours, phone and map.`} schema={schema}>
+  <p class="crumbs"><a href="/">Home</a> / <a href={region.url}>{region.name}</a> / <a href={`/${store.region}/${store.citySlug}/`}>{store.city}</a> / {store.name}</p>
+  <h1>{store.name}</h1>
+  <p>
+    <span class:list={['tag', store.type]}>{typeLabel[store.type]}</span>
+    {store.status === 'temporarily_closed' && <span class="tag warn">Listed as temporarily closed</span>}
+    {store.claimed && <span class="tag">Claimed</span>}
+  </p>
+  {store.description ? <p class="lede">{store.description}</p> : <p class="note">Our note on this shop is coming soon.</p>}
+
+  <div class="store-grid">
+    <div>
+      <dl class="facts">
+        <dt>Address</dt><dd>{store.address}<br />{store.city}, MI {store.zip}<br /><a href={directions} rel="noopener" target="_blank">Get directions</a></dd>
+        {store.phone && <><dt>Phone</dt><dd><a href={`tel:${store.phone}`}>{phoneDisplay}</a></dd></>}
+        {store.website && <><dt>Website</dt><dd><a href={store.website} rel="noopener" target="_blank">{store.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</a></dd></>}
+        <dt>Region</dt><dd><a href={region.url}>{region.name}</a></dd>
+        {store.hours && <><dt>Hours</dt><dd><table class="hours"><tbody>{store.hours.map((h) => <tr><td>{h.day}</td><td>{h.hours}</td></tr>)}</tbody></table></dd></>}
+      </dl>
+      <div class="verify" style="margin-top:22px">
+        {verified
+          ? <p style="margin:0"><strong>Last verified:</strong> {verified}</p>
+          : <p style="margin:0"><strong>Not yet verified.</strong> This listing comes from public business data. Please call or check the shop's site before you go.</p>}
+      </div>
+
+      <details class="form-box">
+        <summary>Report a change</summary>
+        <form class="stack" name="report-change" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="report-change" />
+          <input type="hidden" name="store_id" value={store.id} />
+          <input type="hidden" name="store_name" value={store.name} />
+          <p hidden><label>Leave this empty <input name="bot-field" /></label></p>
+          <label>What's changed?
+            <select name="field" required>
+              <option value="">Pick one</option>
+              <option>Hours</option><option>Phone</option><option>Website</option><option>Address</option>
+              <option>New or used</option><option>Store has closed</option><option>Something else</option>
+            </select>
+          </label>
+          <label>The correct info <textarea name="suggested_value" rows="3" required></textarea></label>
+          <label>Your email (optional, in case we have a question) <input type="email" name="reporter_email" /></label>
+          <button class="btn primary" type="submit">Send it</button>
+        </form>
+      </details>
+
+      <details class="form-box">
+        <summary>Is this your store? Claim it</summary>
+        <p class="muted">Claiming opens soon. Join the list and we'll email you first, so you can add photos, staff picks and events.</p>
+        <form class="stack" name="claim-waitlist" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="claim-waitlist" />
+          <input type="hidden" name="store_id" value={store.id} />
+          <input type="hidden" name="store_name" value={store.name} />
+          <p hidden><label>Leave this empty <input name="bot-field" /></label></p>
+          <label>Your name <input name="name" required /></label>
+          <label>Email <input type="email" name="email" required /></label>
+          <label>Your role <input name="role" placeholder="Owner, manager..." /></label>
+          <button class="btn primary" type="submit">Join the waitlist</button>
+        </form>
+      </details>
+    </div>
+    <div>
+      <Map points={mapPoints([store])} small center={[store.lat, store.lng]} zoom={14} />
+    </div>
+  </div>
+
+  {nearby.length > 0 && (
+    <section>
+      <h2>Make a day of it</h2>
+      <p class="muted">The nearest shops on our map.</p>
+      <div class="grid">
+        {nearby.map((s) => (
+          <article class="card"><h3><a class="stretch" href={s.url}>{s.name}</a></h3><p class="muted" style="margin:0">{s.city}</p></article>
+        ))}
+      </div>
+    </section>
+  )}
+</Base>

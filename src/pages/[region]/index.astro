@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import Map from '../../components/Map.astro';
+import Legend from '../../components/Legend.astro';
+import StoreCard from '../../components/StoreCard.astro';
+import { allRegions, mapPoints } from '../../lib/data.js';
+export function getStaticPaths() {
+  return allRegions.map((r) => ({ params: { region: r.slug }, props: { region: r } }));
+}
+const { region } = Astro.props;
+---
+<Base title={`Independent bookstores in ${region.name}`} description={`${region.stores.length} independent bookstores in ${region.name}, Michigan. ${region.intro}`}>
+  <p class="crumbs"><a href="/">Home</a> / <a href="/regions/">Regions</a> / {region.name}</p>
+  <h1>Bookstores in <span class="hl">{region.name}</span></h1>
+  <p class="lede muted">{region.intro}</p>
+  {region.stores.length > 0 && <><Map points={mapPoints(region.stores)} small /><Legend /></>}
+  <section>
+    <h2>By town</h2>
+    <p>{region.cities.map((c, i) => <>{i > 0 && ' · '}<a href={c.url}>{c.name}</a> ({c.count})</>)}</p>
+  </section>
+  <section>
+    <h2>All {region.stores.length} shops</h2>
+    <div class="grid">{region.stores.map((s) => <StoreCard store={s} />)}</div>
+  </section>
+  <p class="note" style="margin-top:32px">Missing a favorite? <a href="/submit/">Tell us.</a></p>
+</Base>

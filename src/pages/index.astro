@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import Map from '../components/Map.astro';
+import Legend from '../components/Legend.astro';
+import StoreCard from '../components/StoreCard.astro';
+import { allStores, allRegions, mapPoints } from '../lib/data.js';
+const schema = {
+  '@context': 'https://schema.org', '@type': 'WebSite', name: 'Mitten Bookshelf', url: Astro.site?.href,
+};
+---
+<Base schema={schema}>
+  <div class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="note">Every shelf in the Mitten.</span>
+        <h1>Find your next <span class="hl">indie bookstore</span> in Michigan.</h1>
+        <p class="lede">We're mapping every independent bookstore in the state, new and used, from Detroit to the far end of the U.P.</p>
+        <p><a class="btn primary" href="#stores">Browse the list</a> <a class="btn" href="/submit/">Add a store</a></p>
+      </div>
+      <div>
+        <Map points={mapPoints(allStores)} />
+        <Legend />
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Browse by region</h2>
+    <div class="grid">
+      {allRegions.map((r) => (
+        <article class="card region-tile">
+          <h3><a class="stretch" href={r.url}>{r.name}</a></h3>
+          <p class="muted" style="margin:0 0 6px">{r.intro}</p>
+          <span class="count">{r.stores.length} {r.stores.length === 1 ? 'shop' : 'shops'} so far</span>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section id="stores">
+    <h2>All stores</h2>
+    <div class="filter">
+      <label class="sr-only" for="q">Search stores</label>
+      <input id="q" type="search" placeholder="Search by name or town" autocomplete="off" />
+      <label class="sr-only" for="t">Type</label>
+      <select id="t">
+        <option value="">New and used</option>
+        <option value="new">New books</option>
+        <option value="used">Used books</option>
+        <option value="both">New &amp; used</option>
+      </select>
+    </div>
+    <div class="grid" id="store-list">
+      {allStores.map((s) => <StoreCard store={s} />)}
+    </div>
+    <p id="none" class="muted" hidden>No shops match that yet. <a href="/submit/">Tell us about one?</a></p>
+  </section>
+</Base>
+<script>
+  const q = document.getElementById('q') as HTMLInputElement;
+  const t = document.getElementById('t') as HTMLSelectElement;
+  const cards = [...document.querySelectorAll<HTMLElement>('#store-list .card')];
+  const none = document.getElementById('none')!;
+  const run = () => {
+    const term = q.value.trim().toLowerCase();
+    let shown = 0;
+    cards.forEach((c) => {
+      const ok = (!term || c.dataset.name!.includes(term) || c.dataset.city!.includes(term)) &&
+        (!t.value || c.dataset.type === t.value || (t.value !== 'both' && c.dataset.type === 'both'));
+      c.hidden = !ok; if (ok) shown++;
+    });
+    none.hidden = shown > 0;
+  };
+  q.addEventListener('input', run); t.addEventListener('change', run);
+</script>

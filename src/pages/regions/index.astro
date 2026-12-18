@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allRegions } from '../../lib/data.js';
+---
+<Base title="Regions" description="Browse Michigan's independent bookstores by region, from the U.P. to Southeast Michigan.">
+  <section>
+    <h1>Pick a <span class="hl">corner</span> of the Mitten</h1>
+    <div class="grid">
+      {allRegions.map((r) => (
+        <article class="card region-tile">
+          <h2 style="font-size:1.4rem"><a class="stretch" href={r.url}>{r.name}</a></h2>
+          <p class="muted" style="margin:0 0 6px">{r.intro}</p>
+          <span class="count">{r.stores.length} shops in {r.cities.length} {r.cities.length === 1 ? 'town' : 'towns'}</span>
+        </article>
+      ))}
+    </div>
+  </section>
+</Base>

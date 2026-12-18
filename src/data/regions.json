@@ -1,0 +1,8 @@
+[
+  { "slug": "upper-peninsula", "name": "Upper Peninsula", "short": "The U.P.", "intro": "Big lake, long drives, and shops worth every mile. Pack a thermos." },
+  { "slug": "northern-michigan", "name": "Northern Michigan", "short": "Up North", "intro": "Beach towns, cherry country, and the kind of shop you duck into when it starts to rain." },
+  { "slug": "west-michigan", "name": "West Michigan", "short": "West Side", "intro": "From Grand Rapids to the lakeshore, plenty of shelves between the sand dunes." },
+  { "slug": "mid-michigan", "name": "Mid-Michigan", "short": "Mid-Mitten", "intro": "Lansing, Flint, the Tri-Cities and the small towns in between." },
+  { "slug": "southwest-michigan", "name": "Southwest Michigan", "short": "Southwest", "intro": "Kalamazoo and the river towns of the state's southwest corner." },
+  { "slug": "southeast-michigan", "name": "Southeast Michigan", "short": "Southeast", "intro": "Detroit, Ann Arbor and the suburbs. More bookshops than you'd guess, and some you'll want to get lost in." }
+]
