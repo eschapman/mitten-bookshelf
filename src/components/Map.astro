@@ -8,7 +8,7 @@ const id = 'map-' + Math.random().toString(36).slice(2, 8);
 <script>
   import L from 'leaflet';
   import 'leaflet/dist/leaflet.css';
-  const pinColor = { new: '#D9604C', used: '#3A7D7B', both: '#16324F' };
+  const pinColor = { new: '#D9604C', used: '#3A7D7B', both: '#16324F', comics: '#F4C542' };
   document.querySelectorAll<HTMLElement>('.map[data-points]').forEach((el) => {
     if (el.dataset.ready) return;
     el.dataset.ready = '1';
@@ -21,7 +21,7 @@ const id = 'map-' + Math.random().toString(36).slice(2, 8);
     const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
     const markers = pts.map((p: any) =>
       L.circleMarker([p.lat, p.lng], { radius: 8, weight: 2, color: '#16324F', fillColor: pinColor[p.type as keyof typeof pinColor] || '#D9604C', fillOpacity: 0.95 })
-        .bindPopup(`<a href="${p.url}">${esc(p.name)}</a><br>${esc(p.city)}`)
+        .bindPopup(`<a href="${p.url}">${esc(p.name)}</a><br>${esc(p.city)}${p.type === 'comics' ? '<br><strong>Comic shop</strong>' : ''}`)
         .addTo(map));
     if (el.dataset.center) {
       map.setView(JSON.parse(el.dataset.center), Number(el.dataset.zoom) || 12);

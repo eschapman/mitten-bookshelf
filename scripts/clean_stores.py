@@ -50,7 +50,7 @@ def classify(i):
     if CAMPUS.search(t) or CAMPUS_DOMAINS.search(dom): return "exclude", "campus/school store"
     if cat in NONSTORE_CATS: return "exclude", f"not a bookstore ({cat})"
     if RELIGIOUS.search(t) or cat in ("Christian book store", "Religious book store"): return "review", "religious bookstore"
-    if cat == "Comic book store": return "review", "comic shop"
+    if cat == "Comic book store": return "include", "comic shop"
     if re.search(r"librar|publish|\bauthor\b|audio ?books|cash for books|we buy books|book club|series\b", t, re.I): return "review", "may not be a storefront"
     if cat in BOOK_CATS: return "include", ""
     if BOOKY.search(t): return "review", f"sells books, listed as {cat}"
@@ -72,7 +72,7 @@ for i in raw:
     url = re.sub(r"\?.*$", "", i["url"]) if i.get("url") else None
     rec = dict(id=i["cid"], slug=slug(i["title"]), name=i["title"], address=a.get("address"), city=a.get("city"), zip=a.get("zip"),
                region=region(i["latitude"], i["longitude"]), lat=i["latitude"], lng=i["longitude"], phone=i.get("phone"), website=url,
-               type=typ(i), hours=hours(i), description=None,
+               type=typ(i), kind="comics" if (i.get("category") == "Comic book store") else "books", hours=hours(i), description=None,
                status="temporarily_closed" if status == "temporarily_closed" else "unverified",
                source="dataforseo", last_verified_at=None, claimed=False)
     rows.append(dict(bucket=bucket, reason=why, name=rec["name"], city=rec["city"], region=rec["region"], google_category=i.get("category"),

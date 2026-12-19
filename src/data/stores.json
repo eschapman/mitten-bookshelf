@@ -12,6 +12,7 @@
     "phone": "+1616-920-7074",
     "website": "http://www.plumfieldbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -49,6 +50,56 @@
     "claimed": false
   },
   {
+    "id": "4266142518065345653",
+    "slug": "rad-raptor-comics",
+    "name": "Rad Raptor Comics",
+    "address": "209 N Main St",
+    "city": "Adrian",
+    "zip": "49221",
+    "region": "southwest-michigan",
+    "lat": 41.9006864,
+    "lng": -84.03559159999999,
+    "phone": "+1517-438-3212",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "1989646743931890715",
     "slug": "tropetastic-books-and-gifts",
     "name": "Tropetastic Books and Gifts",
@@ -61,6 +112,7 @@
     "phone": null,
     "website": "https://www.tropetasticbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -110,6 +162,7 @@
     "phone": "+1517-258-2450",
     "website": "https://themidnightchapter.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -147,6 +200,106 @@
     "claimed": false
   },
   {
+    "id": "7292767102206174183",
+    "slug": "tardys-underground-comics-and-collectibles",
+    "name": "Tardys Underground Comics & Collectibles",
+    "address": "down stairs, 228 1/2, Trowbridge St",
+    "city": "Allegan",
+    "zip": "49010",
+    "region": "southwest-michigan",
+    "lat": 42.5288961,
+    "lng": -85.85041509999999,
+    "phone": "+1269-355-1720",
+    "website": "http://www.tardys.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "2:30pm to 7:30pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7:30pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7:30pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7:30pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "16483178043053613135",
+    "slug": "big-bens-comix-oasis-and-collectibles",
+    "name": "Big Ben's Comix Oasis and Collectibles",
+    "address": "6711 Allen Rd",
+    "city": "Allen Park",
+    "zip": "48101",
+    "region": "southeast-michigan",
+    "lat": 42.2574245,
+    "lng": -83.2101182,
+    "phone": "+1313-382-0700",
+    "website": "http://comixoasis.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "6485210253317909415",
     "slug": "ballyhoo-books-and-brew",
     "name": "Ballyhoo Books & Brew",
@@ -159,6 +312,7 @@
     "phone": "+1989-763-3704",
     "website": "http://ballyhoobooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -208,6 +362,7 @@
     "phone": "+1810-706-0220",
     "website": "http://www.reliteration.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -245,6 +400,56 @@
     "claimed": false
   },
   {
+    "id": "5938268826108457673",
+    "slug": "bobs-bullpen",
+    "name": "Bob's Bullpen",
+    "address": "117 N 2nd Ave",
+    "city": "Alpena",
+    "zip": "49707",
+    "region": "northern-michigan",
+    "lat": 45.062697299999996,
+    "lng": -83.4331302,
+    "phone": "+1989-356-9558",
+    "website": "http://bobsbullpen.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 3pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 3pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 3pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 3pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 3pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "4373921954039305927",
     "slug": "parallel-45-books-and-gifts",
     "name": "Parallel 45 Books & Gifts",
@@ -257,6 +462,7 @@
     "phone": "+1989-278-8822",
     "website": "http://parallel45books.square.site/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -306,6 +512,7 @@
     "phone": "+1734-929-4112",
     "website": "https://shopbooksweet.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -355,6 +562,7 @@
     "phone": "+1734-665-2757",
     "website": "https://crazywisdombookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -404,6 +612,7 @@
     "phone": "+1734-302-7774",
     "website": "https://www.faadl.org/book_shop",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -453,6 +662,7 @@
     "phone": "+1734-585-5567",
     "website": "http://literatibookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -490,6 +700,56 @@
     "claimed": false
   },
   {
+    "id": "10019785863247995937",
+    "slug": "manga-spot-ann-arbor",
+    "name": "Manga Spot Ann Arbor",
+    "address": "672 Briarwood Cir",
+    "city": "Ann Arbor",
+    "zip": "48108",
+    "region": "southeast-michigan",
+    "lat": 42.2410868,
+    "lng": -83.74686849999999,
+    "phone": "+1734-590-8267",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 9pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 9pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 9pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "6am to 9pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 9pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "8612502177295617761",
     "slug": "motte-and-bailey-booksellers",
     "name": "Motte & Bailey Booksellers",
@@ -502,6 +762,7 @@
     "phone": "+1734-669-0451",
     "website": "http://www.mottebooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -551,6 +812,7 @@
     "phone": "+1734-662-0600",
     "website": "http://www.schulerbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -600,6 +862,7 @@
     "phone": "+1734-995-1008",
     "website": "https://shop.dawntreaderbooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -649,6 +912,7 @@
     "phone": "+1734-994-3241",
     "website": "http://thirdmindbooks.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -686,6 +950,56 @@
     "claimed": false
   },
   {
+    "id": "13287774776160450821",
+    "slug": "vault-of-midnight",
+    "name": "Vault of Midnight",
+    "address": "219 S Main St",
+    "city": "Ann Arbor",
+    "zip": "48104",
+    "region": "southeast-michigan",
+    "lat": 42.2798029,
+    "lng": -83.7484219,
+    "phone": "+1734-998-1413",
+    "website": "http://www.vaultofmidnight.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 10pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 10pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 8pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "11693238550777153370",
     "slug": "west-side-book-shop",
     "name": "West Side Book Shop",
@@ -698,6 +1012,7 @@
     "phone": "+1734-995-1891",
     "website": null,
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -747,6 +1062,7 @@
     "phone": "+1586-784-8873",
     "website": "http://www.squirreledawaybooks.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -796,6 +1112,7 @@
     "phone": "+1269-967-3710",
     "website": "https://shopannemariesbookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -833,6 +1150,106 @@
     "claimed": false
   },
   {
+    "id": "13786933295902664759",
+    "slug": "discount-hobby",
+    "name": "Discount Hobby",
+    "address": "5700 Beckley Rd",
+    "city": "Battle Creek",
+    "zip": "49015",
+    "region": "southwest-michigan",
+    "lat": 42.257982,
+    "lng": -85.185041,
+    "phone": "+1269-979-2262",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "4776525871808389570",
+    "slug": "perfect-storm-comics-and-games",
+    "name": "Perfect Storm Comics and Games",
+    "address": "669 Capital Ave SW",
+    "city": "Battle Creek",
+    "zip": "49015",
+    "region": "southwest-michigan",
+    "lat": 42.303532,
+    "lng": -85.1991595,
+    "phone": "+1269-963-3773",
+    "website": "https://perfectstormmtg.net/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 10pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 10pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 10pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 10pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 8pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "13110624204796118990",
     "slug": "cashmans-comics",
     "name": "Cashman's Comics",
@@ -845,6 +1262,7 @@
     "phone": "+1989-895-1113",
     "website": "http://www.cashmanscomics.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -894,6 +1312,7 @@
     "phone": "+1989-402-1111",
     "website": "http://www.midlandstreetbooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -943,6 +1362,7 @@
     "phone": "+1269-925-8339",
     "website": "http://www.lakesidebooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": null,
     "description": null,
     "status": "temporarily_closed",
@@ -963,6 +1383,7 @@
     "phone": "+1248-543-1177",
     "website": null,
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1012,6 +1433,7 @@
     "phone": "+1248-547-8227",
     "website": "https://mayflowerbookshop.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1049,6 +1471,56 @@
     "claimed": false
   },
   {
+    "id": "16612406018022256939",
+    "slug": "time-travelers-comics-cards-and-collectibles",
+    "name": "Time Travelers: Comics, Cards, & Collectibles",
+    "address": "3116 12 Mile Rd",
+    "city": "Berkley",
+    "zip": "48072",
+    "region": "southeast-michigan",
+    "lat": 42.503202099999996,
+    "lng": -83.1903171,
+    "phone": "+1248-548-7213",
+    "website": "https://timetravelersonline.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "17614660576784871245",
     "slug": "toadvine-books",
     "name": "Toadvine Books",
@@ -1061,6 +1533,7 @@
     "phone": "+1248-439-0409",
     "website": "http://www.toadvinebooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1110,6 +1583,7 @@
     "phone": "+1231-383-4011",
     "website": "https://www.facebook.com/share/1CxHVbTMUW/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1159,6 +1633,7 @@
     "phone": "+1231-465-5178",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1196,6 +1671,56 @@
     "claimed": false
   },
   {
+    "id": "7478460362559897079",
+    "slug": "comic-city-bloomfield",
+    "name": "Comic City - Bloomfield",
+    "address": "2125 S Telegraph Rd Ste d",
+    "city": "Bloomfield Township",
+    "zip": "48302",
+    "region": "southeast-michigan",
+    "lat": 42.6076698,
+    "lng": -83.2975341,
+    "phone": "+1248-334-4139",
+    "website": "http://www.comiccity.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "10299797886159421384",
     "slug": "2-dandelions-bookshop",
     "name": "2 Dandelions Bookshop",
@@ -1208,6 +1733,7 @@
     "phone": "+1810-522-5310",
     "website": "http://www.2dandelionsbookshop.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1257,6 +1783,7 @@
     "phone": "+1517-592-4011",
     "website": "https://www.thetalebearerbookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1306,6 +1833,7 @@
     "phone": "+1269-479-2728",
     "website": "https://www.glendorabookshop.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1355,6 +1883,7 @@
     "phone": "+1616-277-4044",
     "website": "https://rollingrabbitbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1404,6 +1933,7 @@
     "phone": "+1231-775-8171",
     "website": null,
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1453,6 +1983,7 @@
     "phone": "+1231-444-6462",
     "website": "http://www.boundforbooksconsignment.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1502,6 +2033,7 @@
     "phone": "+1231-775-9979",
     "website": "https://www.horizonbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1539,6 +2071,56 @@
     "claimed": false
   },
   {
+    "id": "4412715087850057611",
+    "slug": "comic-city-canton",
+    "name": "Comic City - Canton",
+    "address": "42419 Ford Rd",
+    "city": "Canton Township",
+    "zip": "48187",
+    "region": "southeast-michigan",
+    "lat": 42.321717,
+    "lng": -83.4593676,
+    "phone": "+1734-981-3561",
+    "website": "http://www.comiccity.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "6012009725316449726",
     "slug": "mon-coeur-a-romance-bookstore",
     "name": "Mon Coeur a Romance Bookstore",
@@ -1551,6 +2133,7 @@
     "phone": "+1734-210-1372",
     "website": "https://moncoeurbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1600,6 +2183,7 @@
     "phone": "+1734-397-0999ext.1031",
     "website": "http://cantonpl.org/friends",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1649,6 +2233,7 @@
     "phone": "+1248-549-9900",
     "website": "http://selfesteemshop.com/",
     "type": "both",
+    "kind": "books",
     "hours": null,
     "description": null,
     "status": "unverified",
@@ -1669,6 +2254,7 @@
     "phone": "+1231-437-3083",
     "website": "https://bookportfoliodocs.my.canva.site/docksidebooksmooringschx/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1718,6 +2304,7 @@
     "phone": "+1517-997-6117",
     "website": "http://www.thecozycornerbookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1767,6 +2354,7 @@
     "phone": "+1734-475-7148",
     "website": "http://serendipity-books.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1804,6 +2392,56 @@
     "claimed": false
   },
   {
+    "id": "8584122947340260774",
+    "slug": "warp-9-comics-and-collectibles",
+    "name": "Warp 9 Comics & Collectibles",
+    "address": "21 W 14 Mile Rd",
+    "city": "Clawson",
+    "zip": "48017",
+    "region": "southeast-michigan",
+    "lat": 42.533259799999996,
+    "lng": -83.1466871,
+    "phone": "+1248-288-5699",
+    "website": "http://www.warpninecomics.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "1766522039190630863",
     "slug": "paperback-outlet",
     "name": "Paperback Outlet",
@@ -1816,6 +2454,7 @@
     "phone": "+1586-751-7228",
     "website": "http://www.paperbackoutlet.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1853,6 +2492,56 @@
     "claimed": false
   },
   {
+    "id": "7898767781982305180",
+    "slug": "pop-n-comics-and-collectibles",
+    "name": "Pop' N Comics and collectibles",
+    "address": "41804 Hayes Rd",
+    "city": "Clinton Township",
+    "zip": "48038",
+    "region": "southeast-michigan",
+    "lat": 42.6030599,
+    "lng": -82.9716157,
+    "phone": "+1586-222-9942",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "15270851503444783804",
     "slug": "the-next-chapter-a-romance-bookstore",
     "name": "The Next Chapter, A Romance Bookstore",
@@ -1865,6 +2554,7 @@
     "phone": "+1810-640-4127",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1902,6 +2592,56 @@
     "claimed": false
   },
   {
+    "id": "11334233697947737618",
+    "slug": "crescent-comics-and-games",
+    "name": "Crescent Comics & Games",
+    "address": "16 W Chicago St",
+    "city": "Coldwater",
+    "zip": "49036",
+    "region": "southwest-michigan",
+    "lat": 41.941044,
+    "lng": -85.0016806,
+    "phone": "+1517-781-4426",
+    "website": "https://www.facebook.com/CrescentComicsGames/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 10pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 10pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 10pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 10pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 10pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "4577883457422080798",
     "slug": "grandpas-barn",
     "name": "Grandpa's Barn",
@@ -1914,6 +2654,7 @@
     "phone": "+1906-289-4377",
     "website": "https://grandpasbarnbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -1963,6 +2704,7 @@
     "phone": "+1810-241-6533",
     "website": "http://www.turnthepagemi.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2000,6 +2742,56 @@
     "claimed": false
   },
   {
+    "id": "2515023686694501920",
+    "slug": "green-brain-comics",
+    "name": "Green Brain Comics",
+    "address": "13936 Michigan Ave",
+    "city": "Dearborn",
+    "zip": "48126",
+    "region": "southeast-michigan",
+    "lat": 42.321129,
+    "lng": -83.1801275,
+    "phone": "+1313-582-9444",
+    "website": "https://www.greenbraincomics.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "16470046438264709022",
     "slug": "middle-eastern-bookstore",
     "name": "Middle Eastern Bookstore",
@@ -2012,6 +2804,7 @@
     "phone": "+1313-582-5271",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2049,6 +2842,56 @@
     "claimed": false
   },
   {
+    "id": "7264088881097515451",
+    "slug": "9planets-comics-and-collectibles",
+    "name": "9planets comics and collectibles",
+    "address": "20702 Van Born Rd",
+    "city": "Dearborn Heights",
+    "zip": "48125",
+    "region": "southeast-michigan",
+    "lat": 42.2699429,
+    "lng": -83.2398525,
+    "phone": "+1313-724-6482",
+    "website": "https://www.facebook.com/homeof9planets",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "16184928791904831246",
     "slug": "27th-letter-books",
     "name": "27th Letter Books",
@@ -2061,6 +2904,7 @@
     "phone": "+1313-262-6311",
     "website": "http://www.27thletterbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2110,6 +2954,7 @@
     "phone": "+1646-474-7332",
     "website": "http://bkst.co/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2159,6 +3004,7 @@
     "phone": "+1313-204-5112",
     "website": "http://detroitusedbooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2208,6 +3054,7 @@
     "phone": "+1313-963-6477",
     "website": "https://www.facebook.com/HilalBooksImports/",
     "type": "new",
+    "kind": "books",
     "hours": null,
     "description": null,
     "status": "unverified",
@@ -2228,6 +3075,7 @@
     "phone": "+1313-290-6537",
     "website": "https://www.inthicket.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2277,6 +3125,7 @@
     "phone": "+1313-961-0622",
     "website": "http://www.johnkingbooksdetroit.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2326,6 +3175,7 @@
     "phone": "+1313-649-5951",
     "website": "http://kanbooks.org/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2375,6 +3225,7 @@
     "phone": "+1313-500-4206",
     "website": "http://www.nextchapterbkstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2424,6 +3275,7 @@
     "phone": "+1313-473-7342",
     "website": "http://www.pagesbkshop.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2473,6 +3325,7 @@
     "phone": null,
     "website": "https://purrfiction.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2522,6 +3375,7 @@
     "phone": "+1313-832-1155",
     "website": "http://www.sourcebooksellers.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2571,6 +3425,7 @@
     "phone": "+1313-961-0325",
     "website": "http://www.ugrrbookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2608,6 +3463,56 @@
     "claimed": false
   },
   {
+    "id": "7259404807208900581",
+    "slug": "vault-of-midnight",
+    "name": "Vault of Midnight",
+    "address": "2857 E Grand Blvd",
+    "city": "Detroit",
+    "zip": "48202",
+    "region": "southeast-michigan",
+    "lat": 42.373017,
+    "lng": -83.064651,
+    "phone": "+1313-481-2165",
+    "website": "http://www.vaultofmidnight.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 10pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 10pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 8pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "2506969891333800440",
     "slug": "courageous-books",
     "name": "Courageous Books",
@@ -2620,6 +3525,7 @@
     "phone": "+1734-253-2178",
     "website": "https://www.courageousbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2669,6 +3575,7 @@
     "phone": "+1734-408-1854",
     "website": "https://www.enchanteddepot.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2718,6 +3625,7 @@
     "phone": null,
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2767,6 +3675,7 @@
     "phone": "+1231-536-2020",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2816,6 +3725,7 @@
     "phone": "+1517-332-0112",
     "website": "http://www.curiousbooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2865,6 +3775,7 @@
     "phone": "+1231-334-2010",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2914,6 +3825,7 @@
     "phone": "+1906-786-0751",
     "website": "https://canterburybookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -2963,6 +3875,7 @@
     "phone": "+1231-734-3752",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3012,6 +3925,7 @@
     "phone": "+1989-848-5400",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3061,6 +3975,7 @@
     "phone": "+1248-957-1120",
     "website": "https://www.roadlesstraveledbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3098,6 +4013,56 @@
     "claimed": false
   },
   {
+    "id": "8757556390658678555",
+    "slug": "the-comicade",
+    "name": "The Comicade",
+    "address": "33033 Grand River Ave",
+    "city": "Farmington",
+    "zip": "48336",
+    "region": "southeast-michigan",
+    "lat": 42.4631228,
+    "lng": -83.3731488,
+    "phone": "+1248-987-4017",
+    "website": "http://www.thecomicade.shop/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 9pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9am to 9pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "6579202574550071870",
     "slug": "fentons-open-book",
     "name": "Fenton's Open Book",
@@ -3110,6 +4075,7 @@
     "phone": "+1810-629-8000",
     "website": "http://fentonsopenbook.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3159,6 +4125,7 @@
     "phone": "+1810-629-0050",
     "website": null,
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3208,6 +4175,7 @@
     "phone": "+1248-548-9050",
     "website": "https://www.johnkingbooksdetroit.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3257,6 +4225,7 @@
     "phone": "+1248-629-6001",
     "website": "https://www.loveandotherbooksshop.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3306,6 +4275,7 @@
     "phone": "+1248-544-2010",
     "website": "http://michiganserviceofficena.org/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3355,6 +4325,7 @@
     "phone": "+1248-397-4647",
     "website": "https://www.whistlersdaughterbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3392,6 +4363,127 @@
     "claimed": false
   },
   {
+    "id": "2294380771675468360",
+    "slug": "galaxys-most-wanted-comics",
+    "name": "Galaxy’s Most Wanted Comics",
+    "address": "27379 Telegraph Rd",
+    "city": "Flat Rock",
+    "zip": "48134",
+    "region": "southeast-michigan",
+    "lat": 42.105509399999995,
+    "lng": -83.2871977,
+    "phone": "+1248-296-1848",
+    "website": "https://www.galaxysmostwantedcomics.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": null,
+    "description": null,
+    "status": "temporarily_closed",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "5913533978194711070",
+    "slug": "comic-relief",
+    "name": "Comic Relief",
+    "address": "G4050 Fenton Rd",
+    "city": "Flint",
+    "zip": "48507",
+    "region": "mid-michigan",
+    "lat": 42.972660399999995,
+    "lng": -83.69322729999999,
+    "phone": "+1810-238-7221",
+    "website": "http://www.comicreliefonline.com/",
+    "type": "used",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "6879167675620893803",
+    "slug": "the-amazing-book-store",
+    "name": "The Amazing Book-Store",
+    "address": "3718 Richfield Rd",
+    "city": "Flint",
+    "zip": "48506",
+    "region": "mid-michigan",
+    "lat": 43.0505663,
+    "lng": -83.6400857,
+    "phone": "+1810-736-3025",
+    "website": "http://www.amazebookstore.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "14273872027341564621",
     "slug": "totem-books",
     "name": "Totem Books",
@@ -3404,6 +4496,7 @@
     "phone": "+1810-407-6402",
     "website": "http://totembooksflint.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3453,6 +4546,7 @@
     "phone": "+1810-202-4136",
     "website": "http://www.amaizingbookbee.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3502,6 +4596,7 @@
     "phone": "+1989-652-2900",
     "website": "http://www.charlinsbooknook.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3551,6 +4646,7 @@
     "phone": "+1231-352-9720",
     "website": "https://www.facebook.com/frankfortbookstore",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3588,6 +4684,156 @@
     "claimed": false
   },
   {
+    "id": "6627423022508735677",
+    "slug": "comix-corner",
+    "name": "Comix Corner",
+    "address": "32032 Utica Rd",
+    "city": "Fraser",
+    "zip": "48026",
+    "region": "southeast-michigan",
+    "lat": 42.5321666,
+    "lng": -82.94862239999999,
+    "phone": "+1586-296-2758",
+    "website": "http://comix-corner.edan.io/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "9421289668144703201",
+    "slug": "cosmic-comics-and-toys-east",
+    "name": "Cosmic Comics and Toys East",
+    "address": "33077 Garfield Rd Ste b",
+    "city": "Fraser",
+    "zip": "48026",
+    "region": "southeast-michigan",
+    "lat": 42.5406001,
+    "lng": -82.9502818,
+    "phone": "+1586-420-0834",
+    "website": "https://www.instagram.com/cosmiccomicsandtoys1",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "14266774921577970263",
+    "slug": "a-to-z-cards-comics-coins",
+    "name": "A To Z Cards Comics Coins",
+    "address": "32647 Ford Rd",
+    "city": "Garden City",
+    "zip": "48135",
+    "region": "southeast-michigan",
+    "lat": 42.324691699999995,
+    "lng": -83.3634319,
+    "phone": "+1734-425-6780",
+    "website": "http://www.youratoz.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "12455405766704096135",
     "slug": "cottage-book-shop",
     "name": "Cottage Book Shop",
@@ -3600,6 +4846,7 @@
     "phone": "+1231-334-4223",
     "website": "http://cottagebooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3649,6 +4896,7 @@
     "phone": "+1810-347-4240",
     "website": "https://cottageusedbooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3698,6 +4946,7 @@
     "phone": "+1810-695-7762",
     "website": "http://www.randbusedbooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3747,6 +4996,7 @@
     "phone": "+1616-850-6945",
     "website": "http://loutitlibrary.org/cheapstacks",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3796,6 +5046,7 @@
     "phone": "+1616-296-0465",
     "website": "https://www.facebook.com/usedbooksgh",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3845,6 +5096,7 @@
     "phone": "+1616-846-3520",
     "website": "https://bookmanbookstore.indielite.org/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3894,6 +5146,7 @@
     "phone": "+1616-221-8425",
     "website": null,
     "type": "both",
+    "kind": "books",
     "hours": null,
     "description": null,
     "status": "temporarily_closed",
@@ -3914,6 +5167,7 @@
     "phone": "+1616-454-0111",
     "website": "http://argosgr.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -3963,6 +5217,7 @@
     "phone": null,
     "website": "http://www.booksandmortar.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4012,6 +5267,7 @@
     "phone": "+1616-256-0837",
     "website": "http://www.grandrapidsbookshop.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4061,6 +5317,7 @@
     "phone": "+1616-856-4721",
     "website": "https://cellarbirdbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4098,6 +5355,56 @@
     "claimed": false
   },
   {
+    "id": "13444084503900750307",
+    "slug": "goldmine-comics-and-cards",
+    "name": "Goldmine Comics & Cards",
+    "address": "65 54th St SW",
+    "city": "Grand Rapids",
+    "zip": "49548",
+    "region": "west-michigan",
+    "lat": 42.8663342,
+    "lng": -85.6653005,
+    "phone": "+1616-534-7227",
+    "website": "https://www.facebook.com/GMComicsCards",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "5566674433914414574",
     "slug": "great-matter-books",
     "name": "Great Matter Books",
@@ -4110,6 +5417,7 @@
     "phone": "+1616-617-3220",
     "website": "http://www.greatmatterbooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4159,6 +5467,7 @@
     "phone": "+1616-381-2452",
     "website": "http://www.plumfieldbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4208,6 +5517,7 @@
     "phone": "+1616-381-3094",
     "website": "http://pagesandpeonies.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4257,6 +5567,7 @@
     "phone": "+1616-742-2665",
     "website": "http://www.reduxbooks.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4306,6 +5617,7 @@
     "phone": "+1616-226-4884",
     "website": "http://www.heritagebooks.org/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4355,6 +5667,7 @@
     "phone": "+1616-942-2561",
     "website": "http://www.schulerbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4392,6 +5705,156 @@
     "claimed": false
   },
   {
+    "id": "9244994493377262293",
+    "slug": "tardys-collectors-corner-inc",
+    "name": "Tardy's Collectors Corner Inc",
+    "address": "2009 Eastern Ave SE",
+    "city": "Grand Rapids",
+    "zip": "49507",
+    "region": "west-michigan",
+    "lat": 42.9269098,
+    "lng": -85.64832229999999,
+    "phone": "+1616-247-7828",
+    "website": "http://www.tardys.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10:30am to 7:30pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "2872947834353614170",
+    "slug": "the-comic-signal",
+    "name": "The Comic Signal",
+    "address": "4318 Plainfield Ave NE Ste h",
+    "city": "Grand Rapids",
+    "zip": "49525",
+    "region": "west-michigan",
+    "lat": 43.0410037,
+    "lng": -85.6073321,
+    "phone": "+1616-259-8017",
+    "website": "http://www.comicsignal.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 9pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "8422149701600659064",
+    "slug": "vault-of-midnight",
+    "name": "Vault of Midnight",
+    "address": "95A Monroe Center St NW",
+    "city": "Grand Rapids",
+    "zip": "49503",
+    "region": "west-michigan",
+    "lat": 42.9647806,
+    "lng": -85.670003,
+    "phone": "+1616-776-9013",
+    "website": "http://www.vaultofmidnight.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 10pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 10pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 8pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "4235708550391752386",
     "slug": "a-house-of-books-and-creative-art-studio",
     "name": "A House of Books & Creative Art Studio",
@@ -4404,6 +5867,7 @@
     "phone": null,
     "website": "https://www.ahouseofbooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": null,
     "description": null,
     "status": "unverified",
@@ -4424,6 +5888,7 @@
     "phone": "+1989-745-6464",
     "website": "http://www.hiddennookbooksellers.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4473,6 +5938,7 @@
     "phone": "+1616-302-0216",
     "website": "http://parkendbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4522,6 +5988,7 @@
     "phone": "+1734-982-4028",
     "website": "http://www.theliteraryhideaway.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4571,6 +6038,7 @@
     "phone": "+1313-514-7999",
     "website": "http://www.coreanderschildrensbookshoppe.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4620,6 +6088,7 @@
     "phone": "+1313-824-4932",
     "website": "https://www.shawsbooks.net/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4669,6 +6138,7 @@
     "phone": "+1313-213-9404",
     "website": "http://booksuey.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4718,6 +6188,7 @@
     "phone": "+1906-487-7217",
     "website": "http://shop.finlandiafoundation.org/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4767,6 +6238,7 @@
     "phone": "+1906-523-7511",
     "website": "https://www.facebook.com/SunflowerBooksandCoffee",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4816,6 +6288,7 @@
     "phone": "+1231-526-6658",
     "website": "http://harborspringsbookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4853,6 +6326,56 @@
     "claimed": false
   },
   {
+    "id": "15748572504914386783",
+    "slug": "rabbit-hole-comics",
+    "name": "Rabbit Hole-Comics",
+    "address": "441 E Main St",
+    "city": "Hartford",
+    "zip": "49057",
+    "region": "southwest-michigan",
+    "lat": 42.2076796,
+    "lng": -86.15915969999999,
+    "phone": "+1269-621-5274",
+    "website": "http://rabbithole-comics.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 8pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "8250984973179342193",
     "slug": "the-wild-wood-books-and-music",
     "name": "The Wild Wood Books & Music",
@@ -4865,6 +6388,7 @@
     "phone": "+1269-331-6166",
     "website": "http://www.wildwoodhastings.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4914,6 +6438,7 @@
     "phone": "+1313-865-1288",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -4963,6 +6488,7 @@
     "phone": "+1616-396-8548",
     "website": "https://readersworldbookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5012,6 +6538,7 @@
     "phone": "+1616-419-9918",
     "website": "http://www.bluestockingbookshop.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5061,6 +6588,7 @@
     "phone": "+1616-396-3706",
     "website": "http://tncbookmart.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5110,6 +6638,7 @@
     "phone": "+1248-369-8212",
     "website": "https://www.balconyrowbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5159,6 +6688,7 @@
     "phone": "+1906-370-0548",
     "website": "https://wellreadraccoon.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5208,6 +6738,7 @@
     "phone": "+1989-366-8891",
     "website": null,
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5257,6 +6788,7 @@
     "phone": null,
     "website": "https://www.foam247llc.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5306,6 +6838,7 @@
     "phone": "+1616-669-6730",
     "website": "https://reformedbookoutlet.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5355,6 +6888,7 @@
     "phone": "+1231-238-0338",
     "website": "https://americanchillers.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5404,6 +6938,7 @@
     "phone": "+1231-276-3338",
     "website": "http://www.bluevasebooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5453,6 +6988,7 @@
     "phone": "+1906-236-2046",
     "website": "http://www.batsamore906.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5490,6 +7026,56 @@
     "claimed": false
   },
   {
+    "id": "6734143800194926965",
+    "slug": "nostalgia-ink",
+    "name": "Nostalgia Ink",
+    "address": "139 S Mechanic St",
+    "city": "Jackson",
+    "zip": "49201",
+    "region": "southwest-michigan",
+    "lat": 42.2467167,
+    "lng": -84.4056524,
+    "phone": "+1517-784-8955",
+    "website": "http://nostalgia-ink.net/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "17198050365477666157",
     "slug": "the-book-exchange-of-jackson",
     "name": "The Book Exchange of Jackson",
@@ -5502,6 +7088,7 @@
     "phone": "+1517-748-7655",
     "website": "http://thebookexchangeofjackson.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5551,6 +7138,7 @@
     "phone": "+1269-385-2847",
     "website": "http://www.bookbugkalamazoo.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5600,6 +7188,7 @@
     "phone": "+1269-254-8742",
     "website": "https://bookedupkzoo.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5637,6 +7226,56 @@
     "claimed": false
   },
   {
+    "id": "6611181396628921028",
+    "slug": "fanfare",
+    "name": "Fanfare",
+    "address": "4308 S Westnedge Ave",
+    "city": "Kalamazoo",
+    "zip": "49008",
+    "region": "southwest-michigan",
+    "lat": 42.2475184,
+    "lng": -85.59011079999999,
+    "phone": "+1269-349-8866",
+    "website": "https://fanfareland.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 9pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "18283142392551409133",
     "slug": "kazoo-books",
     "name": "Kazoo Books",
@@ -5649,6 +7288,7 @@
     "phone": "+1269-553-6506",
     "website": "http://kazoobooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5698,6 +7338,7 @@
     "phone": "+1989-684-7876",
     "website": "http://www.buythebookkawkawlin.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5747,6 +7388,7 @@
     "phone": "+1517-893-5946",
     "website": "http://anovelconcept517.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5784,6 +7426,27 @@
     "claimed": false
   },
   {
+    "id": "9786034816408509605",
+    "slug": "aanda-comic-book-store",
+    "name": "A&A Comic Book Store",
+    "address": "421 N Pennsylvania Ave",
+    "city": "Lansing",
+    "zip": "48912",
+    "region": "mid-michigan",
+    "lat": 42.737960199999996,
+    "lng": -84.53822869999999,
+    "phone": "+1517-550-0389",
+    "website": "https://share.collx.app/Pepto1",
+    "type": "new",
+    "kind": "comics",
+    "hours": null,
+    "description": null,
+    "status": "temporarily_closed",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "11656263856119098516",
     "slug": "book-burrow",
     "name": "Book Burrow",
@@ -5796,6 +7459,7 @@
     "phone": "+1517-367-6319",
     "website": "https://www.facebook.com/bookburrowoflansing",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5833,6 +7497,56 @@
     "claimed": false
   },
   {
+    "id": "5034188093906969931",
+    "slug": "chaos-comics-lansing-mall-and-chaos-events",
+    "name": "CHAOS COMICS @ Lansing Mall and CHAOS EVENTS",
+    "address": "Mall, 5374 W Saginaw Hwy",
+    "city": "Lansing",
+    "zip": "48917",
+    "region": "mid-michigan",
+    "lat": 42.7427716,
+    "lng": -84.6276512,
+    "phone": "+1517-204-6391",
+    "website": "http://www.facebook.com/chaoscomics22",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "1pm to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "5883953871029974456",
     "slug": "deadtime-stories-books-and-gifts",
     "name": "Deadtime Stories Books & Gifts",
@@ -5845,6 +7559,7 @@
     "phone": null,
     "website": "http://deadtimestoriesbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5894,6 +7609,7 @@
     "phone": "+1517-346-9900",
     "website": "https://www.everybodyreadsbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5922,6 +7638,106 @@
       {
         "day": "Sun",
         "hours": "12pm to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "7452529895485965011",
+    "slug": "flashback-comics-and-toys",
+    "name": "Flashback Comics and Toys",
+    "address": "2024 E Michigan Ave",
+    "city": "Lansing",
+    "zip": "48912",
+    "region": "mid-michigan",
+    "lat": 42.7333877,
+    "lng": -84.5214634,
+    "phone": "+1517-898-7626",
+    "website": "https://www.facebook.com/FlashbackComicsAndToys",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "5724657513603528830",
+    "slug": "summit-comics-and-games",
+    "name": "Summit Comics & Games",
+    "address": "216 Washington Square b",
+    "city": "Lansing",
+    "zip": "48933",
+    "region": "mid-michigan",
+    "lat": 42.7317993,
+    "lng": -84.5525304,
+    "phone": "+1517-485-2369",
+    "website": "http://www.summitlansing.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 6pm"
       }
     ],
     "description": null,
@@ -5943,6 +7759,7 @@
     "phone": "+1517-883-3619",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -5980,6 +7797,56 @@
     "claimed": false
   },
   {
+    "id": "9010437514486540700",
+    "slug": "comic-explosion",
+    "name": "Comic Explosion",
+    "address": "216 E Nepessing St",
+    "city": "Lapeer",
+    "zip": "48446",
+    "region": "southeast-michigan",
+    "lat": 43.0564308,
+    "lng": -83.3055114,
+    "phone": "+1810-667-3972",
+    "website": "https://www.facebook.com/LapeerComicExplosion/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 1:30pm, 2pm to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "3pm to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "13902269339696202494",
     "slug": "the-neverending-story",
     "name": "The Neverending Story",
@@ -5992,6 +7859,7 @@
     "phone": "+1810-664-9338",
     "website": "https://www.facebook.com/pages/The-Neverending-Story-Used-Book-Shop/170913019623190",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6041,6 +7909,7 @@
     "phone": "+1231-256-2396",
     "website": "https://www.adventuredragon.com/adventure-nerd/good-old-books-rare-used-book-store/",
     "type": "used",
+    "kind": "books",
     "hours": null,
     "description": null,
     "status": "temporarily_closed",
@@ -6061,6 +7930,7 @@
     "phone": "+1810-735-0977",
     "website": "https://facebook.com/belovedbookslinden",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6098,6 +7968,56 @@
     "claimed": false
   },
   {
+    "id": "6498150756863965510",
+    "slug": "cosmic-comics-and-toys",
+    "name": "Cosmic Comics And Toys",
+    "address": "28400 Five Mile Rd",
+    "city": "Livonia",
+    "zip": "48154",
+    "region": "southeast-michigan",
+    "lat": 42.3987475,
+    "lng": -83.32505259999999,
+    "phone": "+1248-339-6131",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "12926589774892090174",
     "slug": "seedlings-braille-books-for-children",
     "name": "Seedlings Braille Books for Children",
@@ -6110,6 +8030,7 @@
     "phone": "+1734-427-8552",
     "website": "http://www.seedlings.org/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6159,6 +8080,7 @@
     "phone": "+1616-319-1614",
     "website": "https://www.bettiespages.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6208,6 +8130,7 @@
     "phone": null,
     "website": "https://goldenhourbookshop.square.site/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6257,6 +8180,7 @@
     "phone": "+1231-425-3421",
     "website": "http://www.windowsillbooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6306,6 +8230,7 @@
     "phone": "+1906-847-6202",
     "website": "http://islandbookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6355,6 +8280,7 @@
     "phone": "+1906-847-4077",
     "website": "http://islandbookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6404,6 +8330,7 @@
     "phone": "+1586-339-5951",
     "website": "http://zoeystreasures.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6453,6 +8380,7 @@
     "phone": "+1734-212-3249",
     "website": "http://www.dragonflyandbirch.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6502,6 +8430,7 @@
     "phone": "+1231-887-4012",
     "website": "https://www.hootandhoneybookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6539,6 +8468,56 @@
     "claimed": false
   },
   {
+    "id": "4637875944702489314",
+    "slug": "rebels-comics",
+    "name": "Rebel's Comics",
+    "address": "380 River St",
+    "city": "Manistee",
+    "zip": "49660",
+    "region": "northern-michigan",
+    "lat": 44.247958,
+    "lng": -86.32270249999999,
+    "phone": "+1231-299-1128",
+    "website": "https://www.rebelsmanistee.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "296393851196464180",
     "slug": "paper-mill-books",
     "name": "Paper Mill Books",
@@ -6551,6 +8530,7 @@
     "phone": "+1906-286-4076",
     "website": "https://themillmanistique.com/the-paper-mill-bookstore-manistique/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6600,6 +8580,7 @@
     "phone": "+1906-458-9917",
     "website": "https://bromleysbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6649,6 +8630,7 @@
     "phone": "+1906-273-0230",
     "website": "https://www.readmylipsbookshop.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6698,6 +8680,7 @@
     "phone": "+1906-228-4448",
     "website": "http://www.snowboundbooks.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6747,6 +8730,7 @@
     "phone": "+1269-558-8111",
     "website": "https://www.newstorybooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6796,6 +8780,7 @@
     "phone": "+1810-364-4590",
     "website": "http://too-little-time.edan.io/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6845,6 +8830,7 @@
     "phone": "+1517-676-6648",
     "website": "https://www.bestsellersbookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6894,6 +8880,7 @@
     "phone": "+1231-972-4140",
     "website": "http://www.mecostabooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6943,6 +8930,7 @@
     "phone": "+1906-424-4024",
     "website": "http://www.bookshop.org/shop/booknookmenominee",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -6992,6 +8980,7 @@
     "phone": null,
     "website": "https://instagram.com/danisellsbooks",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7041,6 +9030,7 @@
     "phone": "+1269-908-9105",
     "website": "https://inkwellarchives.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7090,6 +9080,7 @@
     "phone": "+1989-423-1170",
     "website": "https://bookmarksllc.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7127,6 +9118,56 @@
     "claimed": false
   },
   {
+    "id": "3340625860219284882",
+    "slug": "modern-explorers-guild-jefferson",
+    "name": "Modern Explorers Guild - Jefferson",
+    "address": "4011 Jefferson Ave",
+    "city": "Midland",
+    "zip": "48640",
+    "region": "mid-michigan",
+    "lat": 43.6343049,
+    "lng": -84.22713619999999,
+    "phone": "+1989-865-0505",
+    "website": "https://meguild.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "8551338196893800484",
     "slug": "adventure-ink",
     "name": "Adventure, Ink",
@@ -7139,6 +9180,7 @@
     "phone": "+1734-545-8899",
     "website": "https://adventureink.xyz/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7176,6 +9218,56 @@
     "claimed": false
   },
   {
+    "id": "7034320011077139045",
+    "slug": "wonderworld-comics",
+    "name": "WonderWorld Comics",
+    "address": "Mall of Monroe, 2121 N Monroe St",
+    "city": "Monroe",
+    "zip": "48162",
+    "region": "southeast-michigan",
+    "lat": 41.9476497,
+    "lng": -83.38795309999999,
+    "phone": "+1313-292-8697",
+    "website": "https://wonderworldcomics.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "3970341556533224177",
     "slug": "the-book-nook-and-java-shop",
     "name": "The Book Nook & Java Shop",
@@ -7188,6 +9280,7 @@
     "phone": "+1231-894-5333",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7237,6 +9330,7 @@
     "phone": "+1317-727-3767",
     "website": null,
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7286,6 +9380,7 @@
     "phone": "+1586-468-2665",
     "website": "https://rymaps.xyz/business/paperback-writer-books-kukchs",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7323,6 +9418,56 @@
     "claimed": false
   },
   {
+    "id": "4078670804501499098",
+    "slug": "comic-culture",
+    "name": "Comic Culture",
+    "address": "201 E Broadway St",
+    "city": "Mt Pleasant",
+    "zip": "48858",
+    "region": "mid-michigan",
+    "lat": 43.6046951,
+    "lng": -84.77467829999999,
+    "phone": "+1989-773-8464",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "13487631948570112470",
     "slug": "sleepy-dog-books",
     "name": "Sleepy Dog Books",
@@ -7335,6 +9480,7 @@
     "phone": "+1989-317-0366",
     "website": "http://www.sleepydogbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7384,7 +9530,58 @@
     "phone": "+1231-981-8415",
     "website": "http://www.embracebooks.org/",
     "type": "new",
+    "kind": "books",
     "hours": null,
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "18225329018605008136",
+    "slug": "langes-comics-and-collectibles",
+    "name": "Lange's Comics and Collectibles",
+    "address": "5600 Harvey St",
+    "city": "Muskegon",
+    "zip": "49444",
+    "region": "west-michigan",
+    "lat": 43.1516047,
+    "lng": -86.2018105,
+    "phone": "+1231-798-3097",
+    "website": "http://langessports.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
     "description": null,
     "status": "unverified",
     "source": "dataforseo",
@@ -7404,6 +9601,7 @@
     "phone": "+1586-725-2022",
     "website": "http://www.eccofamilybookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7441,6 +9639,56 @@
     "claimed": false
   },
   {
+    "id": "5101750118938600736",
+    "slug": "mikes-comics",
+    "name": "Mike's Comics",
+    "address": "36121 Green St",
+    "city": "New Baltimore",
+    "zip": "48047",
+    "region": "southeast-michigan",
+    "lat": 42.6796078,
+    "lng": -82.7394101,
+    "phone": "+1586-716-9511",
+    "website": "http://mikescomicsandgames.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "17188991544729448711",
     "slug": "flourish-books-and-plants",
     "name": "Flourish Books & Plants",
@@ -7453,6 +9701,7 @@
     "phone": "+1269-285-2187",
     "website": "https://www.flourishbooksandplants.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7502,6 +9751,7 @@
     "phone": "+1231-414-4056",
     "website": null,
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7551,6 +9801,7 @@
     "phone": "+1906-208-4246",
     "website": "https://northernnookup.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7600,6 +9851,7 @@
     "phone": "+1269-362-1978",
     "website": "https://www.caspersonbooks.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7649,6 +9901,7 @@
     "phone": "+1231-386-1033",
     "website": "https://booksinnorthport.blogspot.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7698,6 +9951,7 @@
     "phone": "+1248-474-6066",
     "website": "http://www.readitagainbooks-novi.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7747,6 +10001,7 @@
     "phone": "+1248-968-1190",
     "website": "http://thebookbeat.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7796,6 +10051,7 @@
     "phone": null,
     "website": "http://www.growingstagesbookclub.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7845,6 +10101,7 @@
     "phone": "+1517-349-8840",
     "website": "http://www.schulerbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7894,6 +10151,7 @@
     "phone": "+1989-251-4200",
     "website": "https://m.facebook.com/fable15/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7943,6 +10201,7 @@
     "phone": "+1989-725-6949",
     "website": "https://jellybeansowosso.square.site/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -7992,6 +10251,7 @@
     "phone": "+1248-800-6722",
     "website": "https://www.instagram.com/onpage18",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8029,6 +10289,56 @@
     "claimed": false
   },
   {
+    "id": "5622042482672533637",
+    "slug": "perfect-storm-west",
+    "name": "Perfect Storm West",
+    "address": "202 E Michigan Ave b",
+    "city": "Paw Paw",
+    "zip": "49079",
+    "region": "southwest-michigan",
+    "lat": 42.2174081,
+    "lng": -85.8906341,
+    "phone": "+1269-913-4189",
+    "website": "https://perfectstormmtg.net/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 10pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 10pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "13716791029907093910",
     "slug": "words-on-pages",
     "name": "Words on Pages",
@@ -8041,6 +10351,7 @@
     "phone": "+1269-762-1970",
     "website": "https://www.wordsonpagesbookshop.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8090,6 +10401,7 @@
     "phone": "+1231-690-7190",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8139,6 +10451,7 @@
     "phone": "+1231-869-3120",
     "website": "http://www.storybookvillageofpentwater.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8188,6 +10501,7 @@
     "phone": "+1231-347-1180",
     "website": "http://www.mcleanandeakin.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8237,6 +10551,7 @@
     "phone": "+1231-347-1180",
     "website": "https://mcleanandeakin.com/used-books",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8286,6 +10601,7 @@
     "phone": "+1734-228-5314",
     "website": "https://www.elephantearbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8323,6 +10639,106 @@
     "claimed": false
   },
   {
+    "id": "11062801717816375039",
+    "slug": "state-of-comics",
+    "name": "State of Comics",
+    "address": "575 Forest Ave",
+    "city": "Plymouth",
+    "zip": "48170",
+    "region": "southeast-michigan",
+    "lat": 42.3685447,
+    "lng": -83.47072399999999,
+    "phone": "+1734-392-7905",
+    "website": "http://www.stateofcomics.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 9pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 9pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 9pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 9pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 10pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 9pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "14694769937085592016",
+    "slug": "pulp-planet",
+    "name": "Pulp Planet",
+    "address": "123 N Saginaw St",
+    "city": "Pontiac",
+    "zip": "48342",
+    "region": "southeast-michigan",
+    "lat": 42.640577,
+    "lng": -83.2934736,
+    "phone": "+1248-494-8290",
+    "website": "https://www.thepulpplanet.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "14739571646558760312",
     "slug": "book-haven",
     "name": "Book Haven",
@@ -8335,6 +10751,7 @@
     "phone": "+1517-639-5550",
     "website": "http://quincybookhaven.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8372,6 +10789,156 @@
     "claimed": false
   },
   {
+    "id": "7734389296729439557",
+    "slug": "comix-oasis-2",
+    "name": "Comix Oasis 2",
+    "address": "20930 Grange Rd",
+    "city": "Riverview",
+    "zip": "48193",
+    "region": "southeast-michigan",
+    "lat": 42.1563229,
+    "lng": -83.2127105,
+    "phone": "+1734-250-8652",
+    "website": "https://www.comixoasis.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "16367526879444952062",
+    "slug": "comix-corner",
+    "name": "Comix Corner",
+    "address": "861 E Auburn Rd",
+    "city": "Rochester Hills",
+    "zip": "48307",
+    "region": "southeast-michigan",
+    "lat": 42.6379099,
+    "lng": -83.11358919999999,
+    "phone": "+1248-852-3356",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "8691590030801450710",
+    "slug": "world-of-riches-and-rubies",
+    "name": "World of Riche's & Rubies",
+    "address": "1053 E Auburn Rd",
+    "city": "Rochester Hills",
+    "zip": "48307",
+    "region": "southeast-michigan",
+    "lat": 42.637392399999996,
+    "lng": -83.11048029999999,
+    "phone": "+1248-651-3715",
+    "website": "https://worldofrichesandrubies.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 3pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "15553076344227791150",
     "slug": "epilogue-books",
     "name": "epilogue books",
@@ -8384,6 +10951,7 @@
     "phone": "+1616-884-0933",
     "website": "https://www.facebook.com/epiloguebooks",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8433,6 +11001,7 @@
     "phone": "+1313-348-0515",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8482,6 +11051,7 @@
     "phone": "+1586-238-2115",
     "website": "https://www.dkbooks.co/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8519,6 +11089,56 @@
     "claimed": false
   },
   {
+    "id": "18238105798912993363",
+    "slug": "liberty-comics-llc",
+    "name": "Liberty Comics Llc",
+    "address": "26631 Gratiot Ave",
+    "city": "Roseville",
+    "zip": "48066",
+    "region": "southeast-michigan",
+    "lat": 42.492039399999996,
+    "lng": -82.9407042,
+    "phone": "+1586-779-4130",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "15772064774361027521",
     "slug": "classic-book-shop",
     "name": "Classic Book Shop",
@@ -8531,6 +11151,7 @@
     "phone": "+1248-549-0220",
     "website": "https://classicbookshop.net/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8580,6 +11201,7 @@
     "phone": "+1248-677-4628",
     "website": "http://www.papertrailbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8629,6 +11251,7 @@
     "phone": "+1248-341-0777",
     "website": "http://www.sidetrackbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8678,6 +11301,7 @@
     "phone": "+1989-270-1081",
     "website": "https://www.blueirisbooksmore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8727,6 +11351,7 @@
     "phone": "+1989-790-0114",
     "website": null,
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8764,6 +11389,106 @@
     "claimed": false
   },
   {
+    "id": "6243729371358638704",
+    "slug": "coys-comics",
+    "name": "Coy's Comics",
+    "address": "3100 Enterprise Dr",
+    "city": "Saginaw",
+    "zip": "48603",
+    "region": "mid-michigan",
+    "lat": 43.4577222,
+    "lng": -83.9776888,
+    "phone": "+1989-401-0007",
+    "website": "http://www.coyscomics.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "9am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "11882352031128930948",
+    "slug": "galaxy-comics",
+    "name": "Galaxy Comics",
+    "address": "2616 State St",
+    "city": "Saginaw",
+    "zip": "48602",
+    "region": "mid-michigan",
+    "lat": 43.436872199999996,
+    "lng": -83.97474439999999,
+    "phone": "+1989-799-6334",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "11534631358236460503",
     "slug": "leopard-print-books",
     "name": "Leopard Print Books",
@@ -8776,6 +11501,7 @@
     "phone": null,
     "website": "https://www.leopardprintbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8825,6 +11551,7 @@
     "phone": "+1734-470-6525",
     "website": "https://www.fineprintbookshop.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8874,6 +11601,7 @@
     "phone": "+1269-888-3576",
     "website": "https://booknooksaugatuck.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8923,6 +11651,7 @@
     "phone": "+1906-253-1768",
     "website": "http://islandbooksandcrafts.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -8960,6 +11689,56 @@
     "claimed": false
   },
   {
+    "id": "14250684225691952292",
+    "slug": "bring-your-old-books",
+    "name": "Bring Your Old Books",
+    "address": "48551 Van Dyke Ave",
+    "city": "Shelby Township",
+    "zip": "48317",
+    "region": "southeast-michigan",
+    "lat": 42.6520736,
+    "lng": -83.03374629999999,
+    "phone": "+1586-731-6473",
+    "website": "http://bringyouroldbooks.com/",
+    "type": "both",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "7756048267755949835",
     "slug": "til-death-books",
     "name": "Til Death Books",
@@ -8972,6 +11751,7 @@
     "phone": "+1586-341-6061",
     "website": "https://www.facebook.com/tildeathbooks",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9021,6 +11801,7 @@
     "phone": "+1269-637-7374",
     "website": "https://www.hellobooksmi.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9058,6 +11839,56 @@
     "claimed": false
   },
   {
+    "id": "383568175782468382",
+    "slug": "kruger-comics",
+    "name": "Kruger Comics",
+    "address": "1210 Phoenix St #6",
+    "city": "South Haven",
+    "zip": "49090",
+    "region": "southwest-michigan",
+    "lat": 42.4016637,
+    "lng": -86.2573154,
+    "phone": "+1269-906-3037",
+    "website": "http://www.krugercomics.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "15500470986982823648",
     "slug": "black-butterfly-books",
     "name": "Black Butterfly Books",
@@ -9070,6 +11901,7 @@
     "phone": "+1248-592-7571",
     "website": "https://blackbutterfly-books.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9119,6 +11951,7 @@
     "phone": "+1616-240-2945",
     "website": "https://www.thesassychicken.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9168,6 +12001,7 @@
     "phone": "+1586-773-7370",
     "website": "https://www.facebook.com/profile.php",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9205,6 +12039,56 @@
     "claimed": false
   },
   {
+    "id": "13694362335051682504",
+    "slug": "jandt-comics",
+    "name": "J&T Comics",
+    "address": "31364 Harper Ave",
+    "city": "St Clair Shores",
+    "zip": "48082",
+    "region": "southeast-michigan",
+    "lat": 42.526440799999996,
+    "lng": -82.8942792,
+    "phone": "+1586-405-9066",
+    "website": "https://www.jtcomics.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "9491790646211190689",
     "slug": "st-johns-book-exchange",
     "name": "St Johns Book Exchange",
@@ -9217,6 +12101,7 @@
     "phone": "+1989-224-7702",
     "website": null,
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9266,6 +12151,7 @@
     "phone": "+1269-982-1110",
     "website": "http://www.foreverbooks.net/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9315,6 +12201,7 @@
     "phone": "+1989-831-8687",
     "website": null,
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9364,6 +12251,7 @@
     "phone": "+1586-446-2646",
     "website": "https://www.sterling-heights.net/1277/Our-Bookstore",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9413,6 +12301,7 @@
     "phone": "+1269-651-6817",
     "website": "http://www.lowrysbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9462,6 +12351,7 @@
     "phone": "+1231-944-6809",
     "website": "http://www.baybooksmi.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9511,6 +12401,7 @@
     "phone": "+1989-305-6157",
     "website": "https://mi-bookish.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9560,6 +12451,7 @@
     "phone": "+1734-374-5665",
     "website": "https://m.facebook.com/anotherlookbooks/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9609,6 +12501,7 @@
     "phone": "+1269-273-7323",
     "website": "http://www.lowrysbooks.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9658,6 +12551,7 @@
     "phone": "+1231-299-0345",
     "website": "https://www.artemisbooksandgoods.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9707,6 +12601,7 @@
     "phone": "+1231-941-5805",
     "website": "http://www.higherselfbookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9756,6 +12651,7 @@
     "phone": "+1231-946-7290",
     "website": "http://horizonbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9805,6 +12701,7 @@
     "phone": "+1231-922-7225",
     "website": "https://landmarkbookstc.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9854,6 +12751,7 @@
     "phone": "+1231-714-0384",
     "website": "http://www.thefoldedleafnomi.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9891,6 +12789,56 @@
     "claimed": false
   },
   {
+    "id": "3614207573700661036",
+    "slug": "top-comics",
+    "name": "Top Comics",
+    "address": "966 W South Airport Rd Ste B",
+    "city": "Traverse City",
+    "zip": "49686",
+    "region": "northern-michigan",
+    "lat": 44.7338132,
+    "lng": -85.5942456,
+    "phone": "+1231-946-3030",
+    "website": "http://www.thetopcomics.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 5:30pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 5:30pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 5:30pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 5:30pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 5:30pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "11941433122921594817",
     "slug": "gilbert-and-ivy",
     "name": "Gilbert and Ivy",
@@ -9903,6 +12851,7 @@
     "phone": "+1269-475-5747",
     "website": "https://bookshop.org/shop/gilbertandivy",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -9952,6 +12901,7 @@
     "phone": "+1248-922-7339",
     "website": "https://www.inscribebooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10001,6 +12951,7 @@
     "phone": "+1586-281-3090",
     "website": "https://calliopebookshelf.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10050,6 +13001,7 @@
     "phone": "+1248-674-8179",
     "website": "http://rjsbookstore.com/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10099,6 +13051,7 @@
     "phone": "+1734-331-0275",
     "website": "https://www.facebook.com/Books-on-the-Ave-491283171295668/",
     "type": "used",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10136,6 +13089,56 @@
     "claimed": false
   },
   {
+    "id": "2053833491591400654",
+    "slug": "comic-city-west-bloomfield",
+    "name": "Comic City - West Bloomfield",
+    "address": "7366 Haggerty Rd",
+    "city": "West Bloomfield Township",
+    "zip": "48322",
+    "region": "southeast-michigan",
+    "lat": 42.5288052,
+    "lng": -83.4363174,
+    "phone": "+1248-592-3049",
+    "website": "http://www.comiccity.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "1229940669762972753",
     "slug": "schuler-books-west-bloomfield",
     "name": "Schuler Books West Bloomfield",
@@ -10148,6 +13151,7 @@
     "phone": "+1248-920-9403",
     "website": "https://www.schulerbooks.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10185,6 +13189,56 @@
     "claimed": false
   },
   {
+    "id": "17129284311477960780",
+    "slug": "west-branch-antiques-and-comics",
+    "name": "West Branch Antiques & Comics",
+    "address": "2990 Cook Rd #103",
+    "city": "West Branch",
+    "zip": "48661",
+    "region": "northern-michigan",
+    "lat": 44.2484906,
+    "lng": -84.2270535,
+    "phone": "+1989-726-5015",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "3876847127462617217",
     "slug": "barretts-books",
     "name": "Barrett's Books",
@@ -10197,6 +13251,7 @@
     "phone": "+1517-202-8438",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10246,6 +13301,7 @@
     "phone": "+1517-996-6360",
     "website": "http://www.thebookfarminc.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10283,6 +13339,56 @@
     "claimed": false
   },
   {
+    "id": "9276919297701587680",
+    "slug": "comic-showcase",
+    "name": "Comic Showcase",
+    "address": "49130 Pontiac Trail",
+    "city": "Wixom",
+    "zip": "48393",
+    "region": "southeast-michigan",
+    "lat": 42.5248255,
+    "lng": -83.5344832,
+    "phone": "+1248-896-2211",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 7pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "15704811269107893444",
     "slug": "brooks-books",
     "name": "Brooks Books",
@@ -10295,6 +13401,7 @@
     "phone": "+1734-589-2665",
     "website": "http://shopbrooksbooks.com/",
     "type": "both",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10344,6 +13451,7 @@
     "phone": null,
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10393,6 +13501,7 @@
     "phone": "+1616-342-4002",
     "website": "https://www.jasonsbooksandcoffee.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10442,6 +13551,7 @@
     "phone": "+1616-408-1380",
     "website": "https://pagesandgrapes.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10491,6 +13601,7 @@
     "phone": "+1734-961-7376",
     "website": "https://www.blackstonebookstore.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10540,6 +13651,7 @@
     "phone": "+1734-714-6124",
     "website": "https://booklovebar.com/",
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10589,6 +13701,7 @@
     "phone": "+1734-717-2968",
     "website": null,
     "type": "new",
+    "kind": "books",
     "hours": [
       {
         "day": "Mon",
@@ -10617,6 +13730,106 @@
       {
         "day": "Sun",
         "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "4099686176631432608",
+    "slug": "fun-4-all-comics-and-games",
+    "name": "Fun 4 All Comics & Games",
+    "address": "3773 Carpenter Rd #3775",
+    "city": "Ypsilanti",
+    "zip": "48197",
+    "region": "southeast-michigan",
+    "lat": 42.234896,
+    "lng": -83.6771259,
+    "phone": "+1734-477-9994",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 9pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "6730934919238716988",
+    "slug": "stadium-cards-and-comics",
+    "name": "Stadium Cards & Comics",
+    "address": "2061 Golfside Rd",
+    "city": "Ypsilanti",
+    "zip": "48197",
+    "region": "southeast-michigan",
+    "lat": 42.2586012,
+    "lng": -83.6605141,
+    "phone": "+1734-434-0283",
+    "website": "http://www.stadiumcc.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 4pm"
       }
     ],
     "description": null,

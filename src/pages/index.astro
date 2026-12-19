@@ -44,10 +44,12 @@ const schema = {
       <input id="q" type="search" placeholder="Search by name or town" autocomplete="off" />
       <label class="sr-only" for="t">Type</label>
       <select id="t">
-        <option value="">New and used</option>
+        <option value="">Everything</option>
         <option value="new">New books</option>
         <option value="used">Used books</option>
         <option value="both">New &amp; used</option>
+        <option value="comics">Comic shops</option>
+        <option value="nocomics">Bookstores only</option>
       </select>
     </div>
     <div class="grid" id="store-list">
@@ -65,8 +67,11 @@ const schema = {
     const term = q.value.trim().toLowerCase();
     let shown = 0;
     cards.forEach((c) => {
-      const ok = (!term || c.dataset.name!.includes(term) || c.dataset.city!.includes(term)) &&
-        (!t.value || c.dataset.type === t.value || (t.value !== 'both' && c.dataset.type === 'both'));
+      const isComic = c.dataset.kind === 'comics';
+      const v = t.value;
+      const typeOk = !v ? true : v === 'comics' ? isComic : v === 'nocomics' ? !isComic
+        : !isComic && (c.dataset.type === v || (v !== 'both' && c.dataset.type === 'both'));
+      const ok = (!term || c.dataset.name!.includes(term) || c.dataset.city!.includes(term)) && typeOk;
       c.hidden = !ok; if (ok) shown++;
     });
     none.hidden = shown > 0;

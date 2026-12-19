@@ -15,7 +15,7 @@ const phoneDisplay = store.phone?.replace(/^\+1(\d{3})-?(\d{3})-?(\d{4})$/, '($1
 const dayMap = { Mon: 'Mo', Tue: 'Tu', Wed: 'We', Thu: 'Th', Fri: 'Fr', Sat: 'Sa', Sun: 'Su' };
 const schema = {
   '@context': 'https://schema.org',
-  '@type': 'BookStore',
+  '@type': store.kind === 'comics' ? 'Store' : 'BookStore',
   name: store.name,
   url: new URL(store.url, Astro.site).href,
   ...(store.website && { sameAs: [store.website] }),
@@ -31,10 +31,12 @@ const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeU
   <p class="crumbs"><a href="/">Home</a> / <a href={region.url}>{region.name}</a> / <a href={`/${store.region}/${store.citySlug}/`}>{store.city}</a> / {store.name}</p>
   <h1>{store.name}</h1>
   <p>
+    {store.kind === 'comics' && <span class="tag comics">💥 Comic shop</span>}
     <span class:list={['tag', store.type]}>{typeLabel[store.type]}</span>
     {store.status === 'temporarily_closed' && <span class="tag warn">Listed as temporarily closed</span>}
     {store.claimed && <span class="tag">Claimed</span>}
   </p>
+  {store.kind === 'comics' && <p class="muted">This is a comic shop. Expect comics and graphic novels first, and maybe some other books too.</p>}
   {store.description ? <p class="lede">{store.description}</p> : <p class="note">Our note on this shop is coming soon.</p>}
 
   <div class="store-grid">

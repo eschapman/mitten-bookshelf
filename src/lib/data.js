@@ -26,4 +26,4 @@ export const regionBySlug = (slug) => allRegions.find((r) => r.slug === slug);
 export const typeLabel = { new: 'New books', used: 'Used books', both: 'New & used' };
 
 export const mapPoints = (list) =>
-  list.map((s) => ({ name: s.name, city: s.city, lat: s.lat, lng: s.lng, url: s.url, type: s.type }));
+  list.map((s) => ({ name: s.name, city: s.city, lat: s.lat, lng: s.lng, url: s.url, type: s.kind === 'comics' ? 'comics' : s.type }));
