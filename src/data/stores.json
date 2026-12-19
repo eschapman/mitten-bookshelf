@@ -150,6 +150,56 @@
     "claimed": false
   },
   {
+    "id": "17331832301276770695",
+    "slug": "stirling-books-and-brew",
+    "name": "Stirling Books & Brew",
+    "address": "119 N Superior St",
+    "city": "Albion",
+    "zip": "49224",
+    "region": "southwest-michigan",
+    "lat": 42.245961099999995,
+    "lng": -84.7531722,
+    "phone": "+1517-629-7560",
+    "website": "http://www.stirlingbooks.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 4pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "6884260926792043773",
     "slug": "the-midnight-chapter",
     "name": "The Midnight Chapter",
@@ -1100,6 +1150,27 @@
     "claimed": false
   },
   {
+    "id": "8221805720013799355",
+    "slug": "b-l-r-comics",
+    "name": "B.L.R. Comics",
+    "address": "171 E Huron Ave",
+    "city": "Bad Axe",
+    "zip": "48413",
+    "region": "southeast-michigan",
+    "lat": 43.802185699999995,
+    "lng": -82.9993427,
+    "phone": "+1989-975-2834",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": null,
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "17577611840557218523",
     "slug": "anne-maries-bookstore",
     "name": "Anne-Marie's Bookstore",
@@ -1671,6 +1742,56 @@
     "claimed": false
   },
   {
+    "id": "4586905490844520837",
+    "slug": "read-my-lips-bookshop",
+    "name": "Read My Lips Bookshop",
+    "address": "768 N Old Woodward Ave",
+    "city": "Birmingham",
+    "zip": "48009",
+    "region": "southeast-michigan",
+    "lat": 42.552626499999995,
+    "lng": -83.2184137,
+    "phone": "+1248-590-2698",
+    "website": "https://readmylipsbookshop.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "10am to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "7478460362559897079",
     "slug": "comic-city-bloomfield",
     "name": "Comic City - Bloomfield",
@@ -1708,6 +1829,56 @@
       {
         "day": "Sat",
         "hours": "10am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "15184214715035123936",
+    "slug": "dust-and-blush-bookshop",
+    "name": "Dust and Blush Bookshop",
+    "address": "116 S Lake St",
+    "city": "Boyne City",
+    "zip": "49712",
+    "region": "northern-michigan",
+    "lat": 45.2130939,
+    "lng": -85.0152257,
+    "phone": "+1940-765-5094",
+    "website": "https://dustandblushbookshop.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
       },
       {
         "day": "Sun",
@@ -1862,6 +2033,56 @@
       {
         "day": "Sun",
         "hours": "12pm to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "5385657695628251508",
+    "slug": "lola-lees-coffee-and-books",
+    "name": "Lola Lee’s Coffee & Books",
+    "address": "350 84th St SW Suite 900",
+    "city": "Byron Center",
+    "zip": "49315",
+    "region": "west-michigan",
+    "lat": 42.8096281,
+    "lng": -85.6711299,
+    "phone": "+1616-217-7451",
+    "website": "https://www.facebook.com/100093392070735/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "9:30am to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "9:30am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "9:30am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "9:30am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "9:30am to 8pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9:30am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "9:30am to 7pm"
       }
     ],
     "description": null,
@@ -2333,6 +2554,56 @@
       {
         "day": "Sun",
         "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "4923109437627818154",
+    "slug": "secret-crisis-comics",
+    "name": "Secret Crisis Comics",
+    "address": "1165 S Main St",
+    "city": "Chelsea",
+    "zip": "48118",
+    "region": "southwest-michigan",
+    "lat": 42.3036625,
+    "lng": -84.0205977,
+    "phone": "+1734-593-7110",
+    "website": "http://www.secretcrisiscomics.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "9am to 4pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 6pm"
       }
     ],
     "description": null,
@@ -3063,6 +3334,56 @@
     "claimed": false
   },
   {
+    "id": "7719945953258388810",
+    "slug": "howard-family-bookstore",
+    "name": "Howard Family Bookstore",
+    "address": "13803 Puritan Ave",
+    "city": "Detroit",
+    "zip": "48235",
+    "region": "southeast-michigan",
+    "lat": 42.409040999999995,
+    "lng": -83.181702,
+    "phone": "+1313-646-4079",
+    "website": "https://www.howardfamilybookstore.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9am to 2pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "9am to 2pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "3326423181813694297",
     "slug": "in-thicket-books-detroit",
     "name": "In Thicket Books Detroit",
@@ -3663,6 +3984,56 @@
     "claimed": false
   },
   {
+    "id": "8374104228468760976",
+    "slug": "olympia-books",
+    "name": "Olympia Books",
+    "address": "208 S Front St",
+    "city": "Dowagiac",
+    "zip": "49047",
+    "region": "southwest-michigan",
+    "lat": 41.9822841,
+    "lng": -86.1093063,
+    "phone": "+1269-462-5890",
+    "website": "http://facebook.com/olymjbooks",
+    "type": "used",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 3pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "18174624315886499233",
     "slug": "books-and-things",
     "name": "Books & Things",
@@ -3754,6 +4125,56 @@
       {
         "day": "Sun",
         "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "773955495785191007",
+    "slug": "jandc-comics-and-collectibles-llc",
+    "name": "J&C Comics and Collectibles LLC",
+    "address": "211 Newman St",
+    "city": "East Tawas",
+    "zip": "48730",
+    "region": "northern-michigan",
+    "lat": 44.2811129,
+    "lng": -83.4911868,
+    "phone": "+1989-260-2433",
+    "website": null,
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 4pm"
       }
     ],
     "description": null,
@@ -4163,6 +4584,56 @@
     "claimed": false
   },
   {
+    "id": "234889820213988409",
+    "slug": "better-books-and-music",
+    "name": "Better Books & Music",
+    "address": "3251 Hilton Rd",
+    "city": "Ferndale",
+    "zip": "48220",
+    "region": "southeast-michigan",
+    "lat": 42.4739986,
+    "lng": -83.12399769999999,
+    "phone": "+1248-307-7274",
+    "website": "https://www.facebook.com/profile.php",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 4pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "12pm to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "4644746388950677991",
     "slug": "john-k-king-books-north",
     "name": "John K. King Books North",
@@ -4304,6 +4775,56 @@
       {
         "day": "Sun",
         "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "17960720759295899115",
+    "slug": "possum-punks",
+    "name": "Possum Punks",
+    "address": "263 W Nine Mile Rd",
+    "city": "Ferndale",
+    "zip": "48220",
+    "region": "southeast-michigan",
+    "lat": 42.460404499999996,
+    "lng": -83.1374556,
+    "phone": null,
+    "website": "https://possumpunks.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 3pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 6pm"
       }
     ],
     "description": null,
@@ -5034,6 +5555,56 @@
     "claimed": false
   },
   {
+    "id": "5333819304024510477",
+    "slug": "otr-behind-the-bookcase-coffee-lab",
+    "name": "OTR Behind The Bookcase Coffee Lab",
+    "address": "1114 Washington Ave Ste A",
+    "city": "Grand Haven",
+    "zip": "49417",
+    "region": "west-michigan",
+    "lat": 43.0606886,
+    "lng": -86.2146982,
+    "phone": "+1616-935-7756",
+    "website": "https://www.instagram.com/otr_behind.the.bookcase/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "8am to 3pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "8am to 3pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "8am to 3pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "8am to 3pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "8am to 3pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "8am to 3pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "441530186617122141",
     "slug": "the-book-cellar",
     "name": "The Book Cellar",
@@ -5150,6 +5721,56 @@
     "hours": null,
     "description": null,
     "status": "temporarily_closed",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "10798799190968931636",
+    "slug": "aletheia-books",
+    "name": "Aletheia Books",
+    "address": "1265 Godfrey Ave SW",
+    "city": "Grand Rapids",
+    "zip": "49503",
+    "region": "west-michigan",
+    "lat": 42.940733,
+    "lng": -85.6863513,
+    "phone": "+1616-919-1101",
+    "website": "https://www.facebook.com/profile.php",
+    "type": "used",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "Closed"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 9pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 7pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
     "source": "dataforseo",
     "last_verified_at": null,
     "claimed": false
@@ -5805,6 +6426,56 @@
     "claimed": false
   },
   {
+    "id": "6257485725056298043",
+    "slug": "the-gathered-shelf",
+    "name": "The Gathered Shelf",
+    "address": "1409 Buchanan Ave SW Ste 4",
+    "city": "Grand Rapids",
+    "zip": "49507",
+    "region": "west-michigan",
+    "lat": 42.9379936,
+    "lng": -85.6723542,
+    "phone": "+1616-320-0661",
+    "website": "https://thegatheredshelfgr.canva.link/",
+    "type": "both",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "Closed"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 7pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "8422149701600659064",
     "slug": "vault-of-midnight",
     "name": "Vault of Midnight",
@@ -6076,6 +6747,56 @@
     "claimed": false
   },
   {
+    "id": "4151862964137860863",
+    "slug": "flyleaf",
+    "name": "Flyleaf",
+    "address": "92 Kercheval Ave",
+    "city": "Grosse Pointe Farms",
+    "zip": "48236",
+    "region": "southeast-michigan",
+    "lat": 42.395005499999996,
+    "lng": -82.90284199999999,
+    "phone": "+1313-771-5544",
+    "website": "https://www.flyleafgp.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "8am to 10pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "8am to 10pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "9am to 4pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "8am to 11pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "10am to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "10152431059225275330",
     "slug": "shaws-books",
     "name": "Shaw's Books",
@@ -6113,6 +6834,56 @@
       {
         "day": "Sat",
         "hours": "11am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "8485126825811101040",
+    "slug": "nacho-mamas-bookshop",
+    "name": "Nacho Mama’s Bookshop",
+    "address": "4681 Washington St",
+    "city": "Hamilton",
+    "zip": "49419",
+    "region": "west-michigan",
+    "lat": 42.6753219,
+    "lng": -86.0016761,
+    "phone": "+1269-680-0770",
+    "website": null,
+    "type": "both",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 4pm"
       },
       {
         "day": "Sun",
@@ -6476,6 +7247,56 @@
     "claimed": false
   },
   {
+    "id": "12010021655800564388",
+    "slug": "expresso-books-and-beans",
+    "name": "Expresso Books & Beans",
+    "address": "3006 W Shr Dr #90",
+    "city": "Holland",
+    "zip": "49424",
+    "region": "west-michigan",
+    "lat": 42.823109099999996,
+    "lng": -86.0892458,
+    "phone": "+1616-994-8093",
+    "website": "https://www.expressobooksandbeans.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "7:30am to 5pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "7:30am to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "7:30am to 5pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "7:30am to 5pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "7:30am to 5pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "9am to 4pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "7486764501333999477",
     "slug": "readers-world",
     "name": "Reader's World",
@@ -6826,6 +7647,56 @@
     "claimed": false
   },
   {
+    "id": "4097537943207607743",
+    "slug": "oliver-and-co-bookstore-llc",
+    "name": "Oliver & Co. Bookstore, LLC",
+    "address": "212 S Michigan Ave",
+    "city": "Howell",
+    "zip": "48843",
+    "region": "mid-michigan",
+    "lat": 42.6060853,
+    "lng": -83.930611,
+    "phone": "+1517-225-5069",
+    "website": "http://www.olivercobooks.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "10am to 2pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "15273224737482309750",
     "slug": "reformed-book-outlet",
     "name": "Reformed Book Outlet",
@@ -7076,6 +7947,56 @@
     "claimed": false
   },
   {
+    "id": "14407229790602627775",
+    "slug": "peabody-lane-books",
+    "name": "Peabody Lane Books",
+    "address": "106 Parkway St",
+    "city": "Jackson",
+    "zip": "49203",
+    "region": "southwest-michigan",
+    "lat": 42.195873,
+    "lng": -84.399727,
+    "phone": null,
+    "website": "https://www.thepeabodylane.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "1pm to 5pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "Closed"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "17198050365477666157",
     "slug": "the-book-exchange-of-jackson",
     "name": "The Book Exchange of Jackson",
@@ -7226,6 +8147,56 @@
     "claimed": false
   },
   {
+    "id": "539780978120379967",
+    "slug": "factory-coffee-bookstore-cafe",
+    "name": "Factory Coffee - Bookstore Cafe",
+    "address": "3019 Oakland Dr",
+    "city": "Kalamazoo",
+    "zip": "49008",
+    "region": "southwest-michigan",
+    "lat": 42.260873499999995,
+    "lng": -85.61212429999999,
+    "phone": "+1269-443-2444",
+    "website": "http://factorycoffee.co/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "7am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "7am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "7am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "8am to 4pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "8am to 9pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "8am to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "6611181396628921028",
     "slug": "fanfare",
     "name": "Fanfare",
@@ -7367,6 +8338,77 @@
       {
         "day": "Sun",
         "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "14053492514373910533",
+    "slug": "wellington-page",
+    "name": "Wellington Page",
+    "address": "3631 44th St SE D",
+    "city": "Kentwood",
+    "zip": "49512",
+    "region": "west-michigan",
+    "lat": 42.8840627,
+    "lng": -85.5760476,
+    "phone": "+1616-797-1800",
+    "website": "http://www.wellington-page.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": null,
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "11123083485526566394",
+    "slug": "prime-time-comics-and-cards",
+    "name": "Prime Time Comics and Cards",
+    "address": "4 N Broadway St",
+    "city": "Lake Orion",
+    "zip": "48362",
+    "region": "southeast-michigan",
+    "lat": 42.7848049,
+    "lng": -83.2396016,
+    "phone": "+1248-693-1735",
+    "website": "http://www.facebook.com/PrimeTimeComicsAndCards",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 3pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 7pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
       }
     ],
     "description": null,
@@ -7918,6 +8960,56 @@
     "claimed": false
   },
   {
+    "id": "4841724833117379823",
+    "slug": "leelanau-books",
+    "name": "Leelanau Books",
+    "address": "109 N Main St",
+    "city": "Leland",
+    "zip": "49654",
+    "region": "northern-michigan",
+    "lat": 45.023434599999995,
+    "lng": -85.76019889999999,
+    "phone": "+1231-256-7111",
+    "website": "http://www.leelanaubooks.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "10848772862474011150",
     "slug": "beloved-books",
     "name": "Beloved Books",
@@ -8011,6 +9103,27 @@
         "hours": "12pm to 6pm"
       }
     ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "16891201585566038319",
+    "slug": "illumination-books-connection",
+    "name": "Illumination Books Connection",
+    "address": "17126 Farmington Rd",
+    "city": "Livonia",
+    "zip": "48152",
+    "region": "southeast-michigan",
+    "lat": 42.412197899999995,
+    "lng": -83.37313499999999,
+    "phone": "+1734-524-1163",
+    "website": null,
+    "type": "used",
+    "kind": "books",
+    "hours": null,
     "description": null,
     "status": "unverified",
     "source": "dataforseo",
@@ -8159,6 +9272,56 @@
       {
         "day": "Sun",
         "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "14308096689757398319",
+    "slug": "book-mark",
+    "name": "Book Mark",
+    "address": "201 S Rath Ave",
+    "city": "Ludington",
+    "zip": "49431",
+    "region": "northern-michigan",
+    "lat": 43.954381399999995,
+    "lng": -86.4490502,
+    "phone": "+1231-843-2537",
+    "website": "http://www.bookmarkludington.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "7:30am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "7:30am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "7:30am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "7:30am to 12pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "7:30am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "7:30am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "7:30am to 4pm"
       }
     ],
     "description": null,
@@ -9368,6 +10531,56 @@
     "claimed": false
   },
   {
+    "id": "7539947254963112876",
+    "slug": "airborne-comics-and-collectibles",
+    "name": "Airborne Comics & Collectibles",
+    "address": "37 N Main St",
+    "city": "Mt Clemens",
+    "zip": "48043",
+    "region": "southeast-michigan",
+    "lat": 42.597822099999995,
+    "lng": -82.8776869,
+    "phone": "+1586-220-9689",
+    "website": "https://airbornecomicscollectibles.com/",
+    "type": "new",
+    "kind": "comics",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "Closed"
+      },
+      {
+        "day": "Wed",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "12pm to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "11am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "11am to 4pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "12903475765579327652",
     "slug": "paperback-writer-books",
     "name": "Paperback Writer Books",
@@ -9518,6 +10731,27 @@
     "claimed": false
   },
   {
+    "id": "8520308639260776155",
+    "slug": "falling-rock-cafe-and-bookstore",
+    "name": "Falling Rock Cafe & Bookstore",
+    "address": "104 E Munising Ave",
+    "city": "Munising",
+    "zip": "49862",
+    "region": "upper-peninsula",
+    "lat": 46.411238,
+    "lng": -86.6548275,
+    "phone": "+1906-387-3008",
+    "website": "http://www.fallingrockcafe.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": null,
+    "description": null,
+    "status": "temporarily_closed",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "6905799158117509273",
     "slug": "embrace-books",
     "name": "Embrace Books",
@@ -9580,6 +10814,56 @@
       {
         "day": "Sun",
         "hours": "12pm to 5pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "8595463999605556745",
+    "slug": "parzivals-books-games-hobbies",
+    "name": "Parzival's Books Games Hobbies",
+    "address": "5600 Harvey St #1032",
+    "city": "Muskegon",
+    "zip": "49444",
+    "region": "west-michigan",
+    "lat": 43.1509913,
+    "lng": -86.2015109,
+    "phone": "+1231-246-4304",
+    "website": "http://parzivalsbooks.com/",
+    "type": "both",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 5pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
       }
     ],
     "description": null,
@@ -9889,6 +11173,56 @@
     "claimed": false
   },
   {
+    "id": "8112552836685890158",
+    "slug": "lorekeeper-booksellers",
+    "name": "LoreKeeper Booksellers",
+    "address": "111 E Main St",
+    "city": "Niles",
+    "zip": "49120",
+    "region": "southwest-michigan",
+    "lat": 41.8300315,
+    "lng": -86.2580505,
+    "phone": "+1269-340-0455",
+    "website": null,
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "Closed"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "14356685878206315054",
     "slug": "dog-ears-books",
     "name": "Dog Ears Books",
@@ -9980,6 +11314,56 @@
       {
         "day": "Sun",
         "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "15807811988803391320",
+    "slug": "borensteins-hebrew-books-and-music-store",
+    "name": "Borenstein's Hebrew Books and Music Store",
+    "address": "25242 Greenfield Rd #1496",
+    "city": "Oak Park",
+    "zip": "48237",
+    "region": "southeast-michigan",
+    "lat": 42.4757521,
+    "lng": -83.20099239999999,
+    "phone": "+1248-967-3920",
+    "website": "http://borensteins.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 7pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "9am to 3pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sun",
+        "hours": "10:30am to 6pm"
       }
     ],
     "description": null,
@@ -10130,6 +11514,56 @@
       {
         "day": "Sun",
         "hours": "11am to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "9489206681291862327",
+    "slug": "guardian-book-co",
+    "name": "Guardian Book Co",
+    "address": "8484 Brown St",
+    "city": "Ottawa Lake",
+    "zip": "49267",
+    "region": "southeast-michigan",
+    "lat": 41.7641041,
+    "lng": -83.7506101,
+    "phone": "+1734-856-2192",
+    "website": null,
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "8am to 5pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "8am to 5pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "8am to 5pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "8am to 5pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "8am to 5pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "8am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
       }
     ],
     "description": null,
@@ -11289,6 +12723,56 @@
     "claimed": false
   },
   {
+    "id": "1032866212660388156",
+    "slug": "the-caboose-sidetrack-bookshop-for-kids",
+    "name": "The Caboose: Sidetrack Bookshop for Kids",
+    "address": "220 W 4th St",
+    "city": "Royal Oak",
+    "zip": "48067",
+    "region": "southeast-michigan",
+    "lat": 42.4873583,
+    "lng": -83.14621369999999,
+    "phone": "+1248-341-0775",
+    "website": "https://www.sidetrackbooks.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "10am to 6pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "3454777918540823549",
     "slug": "blue-iris-books-and-more",
     "name": "Blue Iris Books & More",
@@ -12389,6 +13873,56 @@
     "claimed": false
   },
   {
+    "id": "6910522200166228441",
+    "slug": "bellas-book-nook-and-cafe-l-l-c",
+    "name": "Bellas Book Nook & Cafe L.L.C",
+    "address": "8010 Miller Rd",
+    "city": "Swartz Creek",
+    "zip": "48473",
+    "region": "mid-michigan",
+    "lat": 42.957397,
+    "lng": -83.83115699999999,
+    "phone": "+1810-964-2619",
+    "website": null,
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "8am to 10pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "8am to 10pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "8am to 10pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "8am to 10pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "8am to 10pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "8am to 10pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "8am to 8pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "5600896299767369719",
     "slug": "bookish",
     "name": "Bookish",
@@ -12480,6 +14014,56 @@
       {
         "day": "Sun",
         "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "6445889402350474844",
+    "slug": "wind-and-stars-bookshop",
+    "name": "Wind & Stars Bookshop",
+    "address": "105 N Elm St",
+    "city": "Three Oaks",
+    "zip": "49128",
+    "region": "southwest-michigan",
+    "lat": 41.8023761,
+    "lng": -86.6108288,
+    "phone": "+1269-528-4362",
+    "website": "https://www.windandstarsbookshop.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "11am to 4pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 2pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "10am to 4pm"
       }
     ],
     "description": null,
@@ -13239,6 +14823,56 @@
     "claimed": false
   },
   {
+    "id": "5814448742929096289",
+    "slug": "pats-media-market",
+    "name": "Pat's Media Market",
+    "address": "3263 E Colby St Ste F",
+    "city": "Whitehall",
+    "zip": "49461",
+    "region": "west-michigan",
+    "lat": 43.4074003,
+    "lng": -86.32254309999999,
+    "phone": "+1785-787-8449",
+    "website": null,
+    "type": "both",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 6pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "10am to 5pm"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 5pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "Closed"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
     "id": "3876847127462617217",
     "slug": "barretts-books",
     "name": "Barrett's Books",
@@ -13480,6 +15114,56 @@
       {
         "day": "Sun",
         "hours": "9am to 7pm"
+      }
+    ],
+    "description": null,
+    "status": "unverified",
+    "source": "dataforseo",
+    "last_verified_at": null,
+    "claimed": false
+  },
+  {
+    "id": "7812459543287814020",
+    "slug": "glow-fish-studios",
+    "name": "Glow Fish Studios",
+    "address": "2840 Biddle Ave",
+    "city": "Wyandotte",
+    "zip": "48192",
+    "region": "southeast-michigan",
+    "lat": 42.204797299999996,
+    "lng": -83.14883209999999,
+    "phone": "+1734-552-6323",
+    "website": "http://www.glowfishstudios.com/",
+    "type": "new",
+    "kind": "books",
+    "hours": [
+      {
+        "day": "Mon",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Tue",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Wed",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Thu",
+        "hours": "10am to 4pm"
+      },
+      {
+        "day": "Fri",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sat",
+        "hours": "10am to 8pm"
+      },
+      {
+        "day": "Sun",
+        "hours": "12pm to 6pm"
       }
     ],
     "description": null,

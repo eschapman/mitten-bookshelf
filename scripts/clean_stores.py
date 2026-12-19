@@ -47,12 +47,14 @@ def classify(i):
     dom = i.get("domain") or ""
     if status == "closed_forever": return "exclude", "permanently closed"
     if CHAIN.search(t): return "exclude", "chain"
+    if re.search(r"chapbook cafe|butterfly house", t, re.I): return "exclude", "cafe or gift shop inside another listing"
     if CAMPUS.search(t) or CAMPUS_DOMAINS.search(dom): return "exclude", "campus/school store"
     if cat in NONSTORE_CATS: return "exclude", f"not a bookstore ({cat})"
     if RELIGIOUS.search(t) or cat in ("Christian book store", "Religious book store"): return "review", "religious bookstore"
     if cat == "Comic book store": return "include", "comic shop"
     if re.search(r"librar|publish|\bauthor\b|audio ?books|cash for books|we buy books|book club|series\b", t, re.I): return "review", "may not be a storefront"
     if cat in BOOK_CATS: return "include", ""
+    if cat in ("Cafe", "Coffee shop", "Tea house") and re.search(r"book|novel|librar|chapter", t, re.I): return "include", "book cafe"
     if BOOKY.search(t): return "review", f"sells books, listed as {cat}"
     return "exclude", f"not mainly books ({cat})"
 
@@ -63,6 +65,16 @@ def typ(i):
     return "both" if used and new else ("used" if used else "new")
 
 raw = json.load(open(RAW))
+SWEEP = os.path.join(ROOT, "data/raw/maps_sweep.json")
+if os.path.exists(SWEEP):
+    have = {i["cid"] for i in raw}
+    for m in json.load(open(SWEEP)):
+        if m["cid"] in have: continue
+        m = dict(m)
+        m["work_time"] = {"work_hours": m.pop("work_hours", None) or {}}
+        m["additional_categories"] = m.get("additional_categories") or []
+        m["check_url"] = f"https://www.google.com/maps?cid={m['cid']}"
+        raw.append(m)
 rows = []
 for i in raw:
     a = i.get("address_info") or {}
@@ -118,6 +130,7 @@ for r in rows:
     r.pop("_rec", None); r.pop("aba", None)
 os.makedirs(OUTDIR, exist_ok=True)
 order = {"include": 0, "review": 1, "exclude": 2}
+rows = [r for r in rows if not (r["bucket"] == "exclude" and r["reason"].startswith(("not mainly books", "not a bookstore")) and not BOOKY.search(r["name"]))]
 rows.sort(key=lambda r: (order[r["bucket"]], r["region"], r["city"] or "", r["name"]))
 with open(os.path.join(OUTDIR, "michigan-bookstores-master.csv"), "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0].keys())); w.writeheader(); w.writerows(rows)
