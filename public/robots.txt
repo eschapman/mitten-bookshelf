@@ -1,4 +1,3 @@
+# Pre-launch: keep the whole site out of search engines until launch.
 User-agent: *
-Allow: /
-
-Sitemap: https://mittenbookshelf.com/sitemap-index.xml
+Disallow: /

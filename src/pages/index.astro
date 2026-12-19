@@ -1,80 +1,244 @@
 ---
 import Base from '../layouts/Base.astro';
-import Map from '../components/Map.astro';
-import Legend from '../components/Legend.astro';
-import StoreCard from '../components/StoreCard.astro';
-import { allStores, allRegions, mapPoints } from '../lib/data.js';
+import '../styles/home.css';
+import { allStores, allRegions } from '../lib/data.js';
 const schema = {
   '@context': 'https://schema.org', '@type': 'WebSite', name: 'Mitten Bookshelf', url: Astro.site?.href,
 };
+
+// Hand-drawn Michigan: rough shoreline points (lng, lat), smoothed into curves.
+const LP = [[-86.82,41.76],[-84.81,41.7],[-83.45,41.73],[-83.4,41.92],[-83.15,42.05],[-83.1,42.3],[-82.85,42.4],[-82.72,42.6],[-82.45,42.98],[-82.52,43.3],[-82.65,43.8],[-82.95,44.06],[-83.35,43.95],[-83.65,43.63],[-83.9,43.9],[-83.9,44.08],[-83.55,44.3],[-83.32,44.72],[-83.45,45.05],[-83.4,45.3],[-83.9,45.5],[-84.4,45.68],[-84.75,45.78],[-85.0,45.65],[-85.05,45.4],[-85.35,45.28],[-85.25,45.0],[-85.5,44.85],[-85.6,45.2],[-85.75,45.05],[-86.05,44.9],[-86.25,44.65],[-86.45,44.05],[-86.45,43.55],[-86.25,43.2],[-86.2,42.8],[-86.3,42.4],[-86.55,42.1]];
+const UP = [[-87.6,45.1],[-87.75,45.35],[-88.05,45.78],[-88.7,46.0],[-89.9,46.2],[-90.42,46.57],[-89.5,46.85],[-88.9,47.05],[-88.2,47.45],[-87.95,47.42],[-88.35,47.1],[-88.3,46.95],[-87.6,46.83],[-87.4,46.5],[-86.9,46.45],[-86.6,46.45],[-86.0,46.68],[-85.3,46.75],[-85.0,46.75],[-84.95,46.45],[-84.4,46.5],[-84.1,46.25],[-83.88,46.05],[-84.4,45.98],[-84.75,45.88],[-85.4,46.1],[-86.0,45.95],[-86.6,45.85],[-87.07,45.73],[-87.3,45.5]];
+const K = 97;
+const P = (lng, lat) => [30 + (lng + 90.5) * 0.713 * K, 22 + (47.55 - lat) * K];
+const f = (v) => v.toFixed(1);
+const smooth = (pts) => {
+  const q = pts.map((p) => P(p[0], p[1])), n = q.length;
+  let d = `M${f(q[0][0])} ${f(q[0][1])}`;
+  for (let i = 0; i < n; i++) {
+    const a = q[(i - 1 + n) % n], b = q[i], c = q[(i + 1) % n], e = q[(i + 2) % n];
+    d += `C${f(b[0] + (c[0] - a[0]) / 6)} ${f(b[1] + (c[1] - a[1]) / 6)} ${f(c[0] - (e[0] - b[0]) / 6)} ${f(c[1] - (e[1] - b[1]) / 6)} ${f(c[0])} ${f(c[1])}`;
+  }
+  return d + 'Z';
+};
+const land = [smooth(LP), smooth(UP)];
+const regionIndex = Object.fromEntries(allRegions.map((r, i) => [r.slug, i]));
+const kindOf = (s) => (s.kind === 'comics' ? 'comics' : s.type);
+const stores = allStores.filter((s) => s.lat && s.lng).map((s) => {
+  const [x, y] = P(s.lng, s.lat);
+  return { n: s.name, c: s.city, r: regionIndex[s.region], k: kindOf(s), u: s.url, x: +f(x), y: +f(y) };
+});
+const pins = [...stores].sort((a, b) => a.y - b.y);
+const counts = {
+  books: allStores.filter((s) => s.kind !== 'comics').length,
+  comics: allStores.filter((s) => s.kind === 'comics').length,
+  towns: new Set(allStores.map((s) => s.city)).size,
+};
+const towns = [...new Set(allStores.map((s) => s.city))].sort((a, b) => ((a.length * 7) % 11) - ((b.length * 7) % 11) || a.localeCompare(b)).slice(0, 40);
+const regionsJson = allRegions.map((r) => ({ name: r.name, url: r.url }));
+const DEFAULT_REGION = regionIndex['southeast-michigan'];
 ---
-<Base schema={schema}>
-  <div class="hero">
-    <div class="hero-grid">
+<Base schema={schema} full>
+  <header class="h-hero">
+    <canvas class="ripples" id="ripples" aria-hidden="true"></canvas>
+    <div class="wrap">
       <div>
-        <span class="note">Every shelf in the Mitten.</span>
-        <h1>Find your next <span class="hl">indie bookstore</span> in Michigan.</h1>
-        <p class="lede">We're mapping every independent bookstore in the state, new and used, from Detroit to the far end of the U.P.</p>
-        <p><a class="btn primary" href="#stores">Browse the list</a> <a class="btn" href="/submit/">Add a store</a></p>
+        <span class="hand">Every shelf in the Mitten.</span>
+        <h1>Read local.<br /><span class="mark in">Love local.</span></h1>
+        <p class="lede">We're mapping every independent bookstore in Michigan, so you always know where your next great find is waiting. New, used and comics, from Detroit to the far end of the U.P.</p>
+        <div class="ctas"><a class="btn primary" href="#shelf">Browse the shelves</a><a class="btn" href="#regions">Pick a region</a></div>
       </div>
-      <div>
-        <Map points={mapPoints(allStores)} />
-        <Legend />
+      <div class="stage">
+        <svg id="mimap" viewBox="0 0 600 600" role="img" aria-label="Hand-drawn map of Michigan with a pin for every bookstore">
+          <g>{land.map((d) => <path class="land" d={d} />)}</g>
+          <g>{pins.map((p, i) => <circle class={`pin ${p.k}`} cx={p.x} cy={p.y} r="5" style={`animation-delay:${(2.2 + i * 0.006).toFixed(3)}s`} />)}</g>
+          <g id="ring"><circle r="4" /></g>
+        </svg>
+        <div class="mapnote" aria-hidden="true">the U.P. counts too<svg width="90" height="40" viewBox="0 0 90 40"><path d="M6 6c20 4 40 14 70 26m0 0-12 1m12-1-4-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg></div>
+        <div class="next" aria-live="polite">
+          <small>Your next stop could be</small>
+          <h3 id="nName"><a id="nLink" href="#shelf">&nbsp;</a></h3>
+          <div class="meta" id="nCity">&nbsp;</div>
+          <div class="row"><span class="tag" id="nTag"></span><button class="btn small" id="spin" type="button">Spin again</button></div>
+        </div>
       </div>
     </div>
+    <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path class="b" d="M0 40c160 40 320 40 480 10s320-40 480-5 320 45 540 5v90H0z" /><path d="M0 60c200-30 380-30 560 0s360 30 560 0 260-20 320-10v40H0z" /></svg>
+  </header>
+
+  <div class="marquee" aria-hidden="true"><div>{[...towns, ...towns].map((t) => <span>{t}</span>)}</div></div>
+
+  <div class="wrap counts reveal" id="counts">
+    <div class="count"><b class="c1" data-n={counts.books}>{counts.books}</b><span>bookshops on the map</span></div>
+    <div class="count"><b class="c2" data-n={counts.comics}>{counts.comics}</b><span>comic shops, tagged so you can find them</span></div>
+    <div class="count"><b data-n={counts.towns}>{counts.towns}</b><span>towns with a shelf worth visiting</span></div>
   </div>
 
-  <section>
-    <h2>Browse by region</h2>
-    <div class="grid">
-      {allRegions.map((r) => (
-        <article class="card region-tile">
-          <h3><a class="stretch" href={r.url}>{r.name}</a></h3>
-          <p class="muted" style="margin:0 0 6px">{r.intro}</p>
-          <span class="count">{r.stores.length} {r.stores.length === 1 ? 'shop' : 'shops'} so far</span>
-        </article>
+  <section class="band" id="regions"><div class="wrap">
+    <div class="head reveal"><div><span class="hand">Plan a road trip</span><h2>Six corners of the Mitten</h2></div>
+      <div class="arrows"><button type="button" id="rPrev" aria-label="Previous region">←</button><button type="button" id="rNext" aria-label="Next region">→</button></div></div>
+    <div class="regions reveal" id="regList">
+      {allRegions.map((r, i) => (
+        <button class="reg" type="button" data-r={i} aria-pressed={i === DEFAULT_REGION ? 'true' : 'false'}>
+          <svg viewBox="0 0 600 600" aria-hidden="true">{land.map((d) => <path d={d} />)}{stores.filter((s) => s.r === i).map((s) => <circle cx={s.x} cy={s.y} r="11" />)}</svg>
+          <h3>{r.name}</h3>
+          <p>{r.intro}</p>
+          <span class="hand">{r.stores.length} {r.stores.length === 1 ? 'shop' : 'shops'} so far</span>
+        </button>
       ))}
     </div>
-  </section>
+  </div></section>
 
-  <section id="stores">
-    <h2>All stores</h2>
-    <div class="filter">
-      <label class="sr-only" for="q">Search stores</label>
-      <input id="q" type="search" placeholder="Search by name or town" autocomplete="off" />
-      <label class="sr-only" for="t">Type</label>
-      <select id="t">
-        <option value="">Everything</option>
-        <option value="new">New books</option>
-        <option value="used">Used books</option>
-        <option value="both">New &amp; used</option>
-        <option value="comics">Comic shops</option>
-        <option value="nocomics">Bookstores only</option>
-      </select>
+  <section class="band shelfband" id="shelf"><div class="wrap">
+    <div class="head reveal"><div><span class="hand">Hover a spine, pull a book</span><h2>The whole state, shelved</h2></div></div>
+    <div class="tools">
+      <label class="sr-only" for="q">Search by shop or town</label>
+      <input id="q" type="search" placeholder="Search by shop or town" autocomplete="off" />
+      <div class="chips" id="kinds">
+        {[['all', 'Everything'], ['new', 'New'], ['used', 'Used'], ['comics', 'Comics']].map(([v, l]) => <button class="chip" type="button" data-k={v}>{l}</button>)}
+      </div>
     </div>
-    <div class="grid" id="store-list">
-      {allStores.map((s) => <StoreCard store={s} />)}
+    <div class="chips" id="rchips">
+      <button class="chip" type="button" data-r="-1">All regions</button>
+      {allRegions.map((r, i) => <button class="chip" type="button" data-r={i}>{r.name}</button>)}
     </div>
-    <p id="none" class="muted" hidden>No shops match that yet. <a href="/submit/">Tell us about one?</a></p>
-  </section>
+    <div class="shelfinfo"><span id="shelfCount"></span><a id="shelfRegion" href="/regions/"></a></div>
+    <div class="shelf" id="shelfEl"></div>
+    <noscript><p><a href="/regions/">Browse stores by region</a></p></noscript>
+  </div></section>
+
+  <section class="band" id="why"><div class="wrap">
+    <div class="head reveal"><h2>A map made like a <span class="mark">margin note</span></h2></div>
+    <div class="why">
+      <div class="reveal"><svg viewBox="0 0 90 90" aria-hidden="true"><path d="M45 80S20 52 20 34a25 25 0 0 1 50 0c0 18-25 46-25 46z" /><circle class="a" cx="45" cy="34" r="8" /></svg><h3>Every shop, every corner</h3><p>Big city or two-stoplight town, the U.P. gets the same love as Ann Arbor.</p></div>
+      <div class="reveal"><svg viewBox="0 0 90 90" aria-hidden="true"><path d="M14 22h26v52H14zM50 16h26v58H50z" /><path class="a" d="M20 34h14M56 30h14" /></svg><h3>New and used, side by side</h3><p>No rankings, no stars. A good shelf is a good shelf.</p></div>
+      <div class="reveal"><svg viewBox="0 0 90 90" aria-hidden="true"><path d="M18 70l8-24 34-34 16 16-34 34z" /><path class="a" d="M50 22l16 16" /></svg><h3>Kept fresh by the shops</h3><p>Know a shop we're missing, or spot something out of date? Tell us and we'll fix it.</p></div>
+    </div>
+  </div></section>
+
+  <div class="wrap"><div class="claim reveal">
+    <div><span class="hand">Own a bookshop?</span><h2>Your shelf belongs on the map.</h2></div>
+    <div class="ctas"><a class="btn primary" href="/submit/">Add or update a store</a></div>
+  </div></div>
+
+  <div class="shelfpop" id="pop" role="tooltip"></div>
+  <script type="application/json" id="storeData" set:html={JSON.stringify({ stores, regions: regionsJson, def: DEFAULT_REGION })} />
 </Base>
+
 <script>
-  const q = document.getElementById('q') as HTMLInputElement;
-  const t = document.getElementById('t') as HTMLSelectElement;
-  const cards = [...document.querySelectorAll<HTMLElement>('#store-list .card')];
-  const none = document.getElementById('none')!;
-  const run = () => {
-    const term = q.value.trim().toLowerCase();
-    let shown = 0;
-    cards.forEach((c) => {
-      const isComic = c.dataset.kind === 'comics';
-      const v = t.value;
-      const typeOk = !v ? true : v === 'comics' ? isComic : v === 'nocomics' ? !isComic
-        : !isComic && (c.dataset.type === v || (v !== 'both' && c.dataset.type === 'both'));
-      const ok = (!term || c.dataset.name!.includes(term) || c.dataset.city!.includes(term)) && typeOk;
-      c.hidden = !ok; if (ok) shown++;
-    });
-    none.hidden = shown > 0;
+  const $ = (i: string) => document.getElementById(i)!;
+  const { stores: S, regions: R, def } = JSON.parse($('storeData').textContent || '{}');
+  const LABEL: Record<string, string> = { new: 'New books', used: 'Used books', both: 'New & used', comics: 'Comic shop' };
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const esc = (v: string) => String(v).replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
+
+  document.querySelectorAll<SVGPathElement>('#mimap .land').forEach((p) => p.style.setProperty('--len', String(Math.ceil(p.getTotalLength()))));
+
+  /* next stop card */
+  const ring = $('ring');
+  const show = (d: any, flick = false) => {
+    const a = $('nLink') as HTMLAnchorElement;
+    a.textContent = d.n; a.href = d.u;
+    $('nCity').textContent = `${d.c}, ${R[d.r].name}`;
+    const t = $('nTag'); t.className = 'tag ' + d.k; t.textContent = LABEL[d.k];
+    ring.style.transform = `translate(${d.x}px,${d.y}px)`;
+    if (flick) { const h = $('nName'); h.classList.remove('flick'); void h.offsetWidth; h.classList.add('flick'); }
   };
-  q.addEventListener('input', run); t.addEventListener('change', run);
+  const rnd = () => S[(Math.random() * S.length) | 0];
+  let timer: number, spinning = false;
+  const auto = () => { clearInterval(timer); if (!RM) timer = window.setInterval(() => show(rnd()), 3600); };
+  $('spin').addEventListener('click', () => {
+    if (spinning) return; spinning = true; clearInterval(timer);
+    let n = 0;
+    const step = () => { show(rnd(), true); n++; if (n < 18 && !RM) setTimeout(step, 40 + n * n * 1.4); else { spinning = false; auto(); } };
+    step();
+  });
+  ring.style.transition = 'none'; show(rnd()); setTimeout(() => (ring.style.transition = ''), 50); auto();
+
+  /* lake ripples */
+  const cv = $('ripples') as HTMLCanvasElement, cx = cv.getContext('2d')!;
+  let vis = true;
+  const dpr = Math.min(2, devicePixelRatio || 1);
+  const size = () => { cv.width = cv.clientWidth * dpr; cv.height = cv.clientHeight * dpr; };
+  const rip = (t: number) => {
+    const w = cv.width, h = cv.height; cx.clearRect(0, 0, w, h); cx.lineWidth = 1.2 * dpr; cx.strokeStyle = '#16324F';
+    for (let i = 0; i < 16; i++) {
+      cx.globalAlpha = 0.06 + 0.05 * Math.sin(i); cx.beginPath(); const y0 = h * (0.12 + i * 0.055);
+      for (let x = 0; x <= w; x += 12 * dpr) {
+        const y = y0 + Math.sin(x / (180 * dpr) + t / 2400 + i * 0.6) * 10 * dpr + Math.sin(x / (70 * dpr) - t / 1700 + i) * 4 * dpr;
+        x ? cx.lineTo(x, y) : cx.moveTo(x, y);
+      }
+      cx.stroke();
+    }
+  };
+  const loop = (t: number) => { if (vis) rip(t); requestAnimationFrame(loop); };
+  const ripRO = new ResizeObserver(() => { size(); rip(0); }); ripRO.observe(cv);
+  const ripIO = new IntersectionObserver((e) => (vis = e[0].isIntersecting)); ripIO.observe(cv);
+  if (!RM) requestAnimationFrame(loop);
+
+  /* regions */
+  const rl = $('regList');
+  $('rPrev').addEventListener('click', () => rl.scrollBy({ left: -300, behavior: 'smooth' }));
+  $('rNext').addEventListener('click', () => rl.scrollBy({ left: 300, behavior: 'smooth' }));
+  rl.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>('.reg'); if (!b) return;
+    state.r = +b.dataset.r!; sync(); $('shelf').scrollIntoView({ behavior: RM ? 'auto' : 'smooth' });
+  });
+
+  /* shelf */
+  const state = { r: def as number, k: 'all', q: '' };
+  const PAL = [['#D9604C', '#fff'], ['#3A7D7B', '#fff'], ['#16324F', '#F7F1E3'], ['#F4C542', '#16324F'], ['#CFE3E8', '#16324F'], ['#F7F1E3', '#16324F'], ['#b9d6dd', '#16324F']];
+  const hash = (s: string) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return Math.abs(h); };
+  const sync = () => {
+    document.querySelectorAll<HTMLElement>('#rchips .chip').forEach((c) => c.setAttribute('aria-pressed', String(+c.dataset.r! === state.r)));
+    document.querySelectorAll<HTMLElement>('#kinds .chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.k === state.k)));
+    document.querySelectorAll<HTMLElement>('.reg').forEach((c) => c.setAttribute('aria-pressed', String(+c.dataset.r! === state.r)));
+    const q = state.q.toLowerCase();
+    const list = S.map((d: any, i: number) => [d, i]).filter(([d]: any) =>
+      (state.r < 0 || d.r === state.r) &&
+      (state.k === 'all' || (state.k === 'comics' ? d.k === 'comics' : d.k === state.k || d.k === 'both')) &&
+      (!q || (d.n + ' ' + d.c).toLowerCase().includes(q)))
+      .sort((a: any, b: any) => a[0].c.localeCompare(b[0].c) || a[0].n.localeCompare(b[0].n));
+    $('shelfEl').innerHTML = list.length ? list.map(([d, i]: any, k: number) => {
+      const h = hash(d.n), c = d.k === 'comics' ? PAL[3] : PAL[h % PAL.length], H = 140 + (h % 60), W = Math.min(46, (24 + d.n.length * 0.5) | 0);
+      return `<a class="spine" href="${esc(d.u)}" data-i="${i}" style="--c:${c[0]};--t:${c[1]};--h:${H}px;--w:${W}px;margin-top:${206 - H}px;animation-delay:${Math.min(k * 12, 900)}ms">${esc(d.n)}</a>`;
+    }).join('') : `<p class="empty">No spines match that yet. Know a shop we're missing? <a href="/submit/">Tell us.</a></p>`;
+    $('shelfCount').textContent = `${list.length} ${list.length === 1 ? 'shop' : 'shops'} on this shelf`;
+    const ra = $('shelfRegion') as HTMLAnchorElement;
+    if (state.r >= 0) { ra.textContent = `See the ${R[state.r].name} page`; ra.href = R[state.r].url; } else { ra.textContent = 'Browse by region'; ra.href = '/regions/'; }
+  };
+  $('rchips').addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLElement>('.chip'); if (b) { state.r = +b.dataset.r!; sync(); } });
+  $('kinds').addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLElement>('.chip'); if (b) { state.k = b.dataset.k!; sync(); } });
+  $('q').addEventListener('input', (e) => { state.q = (e.target as HTMLInputElement).value.trim(); sync(); });
+  const pop = $('pop');
+  const tip = (el: HTMLElement | null) => {
+    if (!el) { pop.classList.remove('on'); return; }
+    const d = S[+el.dataset.i!], r = el.getBoundingClientRect();
+    pop.innerHTML = `<h3>${esc(d.n)}</h3><div>${esc(d.c)}, ${esc(R[d.r].name)}</div><div style="margin-top:8px"><span class="tag ${d.k}">${LABEL[d.k]}</span></div>`;
+    let x = r.left + r.width / 2 - 140; x = Math.max(10, Math.min(innerWidth - 290, x));
+    let y = r.top - pop.offsetHeight - 14; if (y < 80) y = r.bottom + 10;
+    pop.style.left = x + 'px'; pop.style.top = y + 'px'; pop.classList.add('on');
+  };
+  const sh = $('shelfEl');
+  sh.addEventListener('pointerover', (e) => tip((e.target as HTMLElement).closest('.spine')));
+  sh.addEventListener('pointerleave', () => tip(null));
+  sh.addEventListener('focusin', (e) => tip((e.target as HTMLElement).closest('.spine')));
+  sh.addEventListener('focusout', () => tip(null));
+  addEventListener('scroll', () => pop.classList.remove('on'), { passive: true });
+  sync();
+
+  /* reveal + count-up */
+  document.querySelectorAll<HTMLElement>('[data-n]').forEach((b) => { if (!RM) b.textContent = '0'; });
+  const revealIO = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    const el = e.target as HTMLElement; el.classList.add('in');
+    el.querySelectorAll('.mark').forEach((m) => m.classList.add('in'));
+    if (el.id === 'counts' && !RM) el.querySelectorAll<HTMLElement>('[data-n]').forEach((b) => {
+      const end = +b.dataset.n!, t1 = performance.now();
+      const step = (t: number) => { const p = Math.min(1, (t - t1) / 1400); b.textContent = String(Math.round(end * (1 - (1 - p) ** 3))); if (p < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    });
+    revealIO.unobserve(el);
+  }), { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach((el) => revealIO.observe(el));
 </script>

@@ -1,15 +1,14 @@
 ---
 import '../styles/global.css';
 import mark from '../components/mark.svg?url';
-const { title, description = 'Every independent bookstore in Michigan, on one map. Read local. Love local.', schema } = Astro.props;
+const { title, description = 'Every independent bookstore in Michigan, on one map. Read local. Love local.', schema, full = false } = Astro.props;
 const path = Astro.url.pathname;
 const fullTitle = title ? `${title} | Mitten Bookshelf` : 'Mitten Bookshelf | Every indie bookstore in Michigan';
 const canonical = new URL(path, Astro.site).href;
 const nav = [
-  { href: '/', label: 'Map' },
+  { href: '/#shelf', label: 'Browse' },
   { href: '/regions/', label: 'Regions' },
   { href: '/about/', label: 'About' },
-  { href: '/submit/', label: 'Add a store' },
 ];
 ---
 <!doctype html>
@@ -19,6 +18,7 @@ const nav = [
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
+  <meta name="robots" content="noindex, nofollow" />
   <link rel="canonical" href={canonical} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:title" content={fullTitle} />
@@ -27,34 +27,44 @@ const nav = [
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Nunito+Sans:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Nunito+Sans:wght@400;600;700;800&family=Young+Serif&display=swap" rel="stylesheet" />
   {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
   <slot name="head" />
 </head>
-<body>
+<body class:list={{ home: full }}>
   <a class="sr-only" href="#main">Skip to content</a>
-  <header class="site-head">
+  <header class="site-head" id="site-head">
     <div class="wrap">
       <a class="brand" href="/"><img src={mark} alt="" width="40" height="40" />Mitten Bookshelf</a>
       <nav class="nav" aria-label="Main">
-        {nav.map((n) => <a href={n.href} aria-current={(n.href === '/' ? path === '/' : path.startsWith(n.href)) ? 'page' : undefined}>{n.label}</a>)}
+        {nav.map((n) => <a class="navlink" href={n.href} aria-current={path.startsWith(n.href) && n.href !== '/#shelf' ? 'page' : undefined}>{n.label}</a>)}
+        <a class="btn primary small" href="/submit/" aria-current={path.startsWith('/submit/') ? 'page' : undefined}>Add a store</a>
       </nav>
     </div>
   </header>
-  <main id="main" class="wrap">
+  <main id="main" class:list={{ wrap: !full }}>
     <slot />
   </main>
   <footer class="site-foot">
+    <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path class="b" d="M0 40c160 40 320 40 480 10s320-40 480-5 320 45 540 5v90H0z"/><path d="M0 60c200-30 380-30 560 0s360 30 560 0 260-20 320-10v40H0z"/></svg>
     <div class="wrap">
       <div>
-        <p><span class="note">Read local. Love local.</span></p>
-        <p class="muted">We're mapping every independent bookstore in Michigan, so you always know where your next great find is waiting.</p>
+        <p class="big">Dog-ear the<br />whole state.</p>
+        <p class="note">Read local. Love local.</p>
+        <p class="muted-light">We're mapping every independent bookstore in Michigan, so you always know where your next great find is waiting. Store info changes, so check before you drive.</p>
       </div>
-      <div>
-        <p><a href="/submit/">Know a shop we missed?</a><br /><a href="/about/">About this map</a></p>
-        <p class="muted">Store info changes. Always check before you drive.</p>
-      </div>
+      <ul>
+        <li><a href="/#shelf">Browse the shelves</a></li>
+        <li><a href="/regions/">Regions</a></li>
+        <li><a href="/about/">About this map</a></li>
+        <li><a href="/submit/">Know a shop we missed?</a></li>
+      </ul>
     </div>
   </footer>
+  <script>
+    const head = document.getElementById('site-head');
+    const onScroll = () => head?.classList.toggle('solid', scrollY > 30);
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  </script>
 </body>
 </html>
